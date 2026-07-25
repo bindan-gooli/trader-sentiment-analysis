@@ -1,0 +1,4314 @@
+{
+  "benchmark": {
+    "name": "Actual Historical Trader Performance",
+    "total_pnl": 10296958.943435999,
+    "win_rate": 0.8320147881388399,
+    "total_trades": 211224
+  },
+  "strategy_1": {
+    "name": "Regime-Switching Asset Selection Strategy",
+    "total_pnl": 7960953.1821935,
+    "win_rate": 0.8443820405363401,
+    "alpha_over_benchmark": -2336005.7612424986,
+    "total_trades": 93299
+  },
+  "strategy_2": {
+    "name": "Sentiment-Adaptive Position Sizing Strategy",
+    "total_pnl": 11908099.54701248,
+    "win_rate": 0.8320147881388399,
+    "alpha_over_benchmark": 1611140.6035764813,
+    "total_trades": 104408
+  },
+  "strategy_3": {
+    "name": "Contrarian Whale Copy Trading Strategy",
+    "total_pnl": 4683776.2238880005,
+    "win_rate": 0.9023211905819636,
+    "total_trades": 39743
+  },
+  "equity_curves": [
+    {
+      "date_utc": "2023-04-30",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 0.0,
+      "cum_strat1": 0.0,
+      "cum_strat2": 0.0
+    },
+    {
+      "date_utc": "2023-12-04",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 0.0,
+      "cum_strat1": 0.0,
+      "cum_strat2": 0.0
+    },
+    {
+      "date_utc": "2023-12-13",
+      "benchmark_pnl": -281.80463900000007,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": -50.00615269999997,
+      "cum_benchmark": -281.80463900000007,
+      "cum_strat1": 0.0,
+      "cum_strat2": -50.00615269999997
+    },
+    {
+      "date_utc": "2023-12-14",
+      "benchmark_pnl": 51.737868,
+      "strat1_pnl": 51.737868,
+      "strat2_pnl": 96.17871983999999,
+      "cum_benchmark": -230.06677100000007,
+      "cum_strat1": 51.737868,
+      "cum_strat2": 46.17256714000001
+    },
+    {
+      "date_utc": "2023-12-16",
+      "benchmark_pnl": 329.708097,
+      "strat1_pnl": 300.909537,
+      "strat2_pnl": 441.80884998,
+      "cum_benchmark": 99.64132599999994,
+      "cum_strat1": 352.647405,
+      "cum_strat2": 487.98141712
+    },
+    {
+      "date_utc": "2023-12-17",
+      "benchmark_pnl": -24.725312000000002,
+      "strat1_pnl": -24.725312000000002,
+      "strat2_pnl": -36.09895552,
+      "cum_benchmark": 74.91601399999993,
+      "cum_strat1": 327.922093,
+      "cum_strat2": 451.8824616
+    },
+    {
+      "date_utc": "2023-12-18",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 74.91601399999993,
+      "cum_strat1": 327.922093,
+      "cum_strat2": 451.8824616
+    },
+    {
+      "date_utc": "2023-12-19",
+      "benchmark_pnl": 1062.278674,
+      "strat1_pnl": 217.66493400000002,
+      "strat2_pnl": 1550.92686404,
+      "cum_benchmark": 1137.1946879999998,
+      "cum_strat1": 545.587027,
+      "cum_strat2": 2002.80932564
+    },
+    {
+      "date_utc": "2023-12-20",
+      "benchmark_pnl": 230.269674,
+      "strat1_pnl": 230.269674,
+      "strat2_pnl": 340.79911752,
+      "cum_benchmark": 1367.4643619999997,
+      "cum_strat1": 775.856701,
+      "cum_strat2": 2343.60844316
+    },
+    {
+      "date_utc": "2023-12-21",
+      "benchmark_pnl": 407.933948,
+      "strat1_pnl": 407.933948,
+      "strat2_pnl": 571.1075271999999,
+      "cum_benchmark": 1775.3983099999996,
+      "cum_strat1": 1183.790649,
+      "cum_strat2": 2914.71597036
+    },
+    {
+      "date_utc": "2023-12-22",
+      "benchmark_pnl": 288.769379,
+      "strat1_pnl": 146.936704,
+      "strat2_pnl": 427.37868091999997,
+      "cum_benchmark": 2064.1676889999994,
+      "cum_strat1": 1330.727353,
+      "cum_strat2": 3342.09465128
+    },
+    {
+      "date_utc": "2023-12-23",
+      "benchmark_pnl": 891.334604,
+      "strat1_pnl": 900.9116319999999,
+      "strat2_pnl": 1247.8684455999999,
+      "cum_benchmark": 2955.5022929999996,
+      "cum_strat1": 2231.638985,
+      "cum_strat2": 4589.96309688
+    },
+    {
+      "date_utc": "2023-12-24",
+      "benchmark_pnl": -127.79599599999999,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": -184.72829799999997,
+      "cum_benchmark": 2827.7062969999997,
+      "cum_strat1": 2231.638985,
+      "cum_strat2": 4405.23479888
+    },
+    {
+      "date_utc": "2023-12-26",
+      "benchmark_pnl": 790.0414470000001,
+      "strat1_pnl": 790.0414470000001,
+      "strat2_pnl": 1121.85885474,
+      "cum_benchmark": 3617.747744,
+      "cum_strat1": 3021.680432,
+      "cum_strat2": 5527.093653620001
+    },
+    {
+      "date_utc": "2023-12-27",
+      "benchmark_pnl": -1494.930674,
+      "strat1_pnl": -1494.930674,
+      "strat2_pnl": -2182.5987840400003,
+      "cum_benchmark": 2122.81707,
+      "cum_strat1": 1526.7497580000002,
+      "cum_strat2": 3344.4948695800003
+    },
+    {
+      "date_utc": "2023-12-28",
+      "benchmark_pnl": -818.801864,
+      "strat1_pnl": -818.801864,
+      "strat2_pnl": -1195.45072144,
+      "cum_benchmark": 1304.015206,
+      "cum_strat1": 707.9478940000001,
+      "cum_strat2": 2149.0441481400003
+    },
+    {
+      "date_utc": "2023-12-29",
+      "benchmark_pnl": 630.420437,
+      "strat1_pnl": 666.585221,
+      "strat2_pnl": 909.2466851,
+      "cum_benchmark": 1934.435643,
+      "cum_strat1": 1374.5331150000002,
+      "cum_strat2": 3058.29083324
+    },
+    {
+      "date_utc": "2023-12-30",
+      "benchmark_pnl": 81.57134199999999,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 301.38276208,
+      "cum_benchmark": 2016.006985,
+      "cum_strat1": 1374.5331150000002,
+      "cum_strat2": 3359.6735953200005
+    },
+    {
+      "date_utc": "2023-12-31",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 2016.006985,
+      "cum_strat1": 1374.5331150000002,
+      "cum_strat2": 3359.6735953200005
+    },
+    {
+      "date_utc": "2024-01-01",
+      "benchmark_pnl": -382.32568100000003,
+      "strat1_pnl": -239.265388,
+      "strat2_pnl": -514.3530899,
+      "cum_benchmark": 1633.681304,
+      "cum_strat1": 1135.2677270000001,
+      "cum_strat2": 2845.3205054200007
+    },
+    {
+      "date_utc": "2024-01-02",
+      "benchmark_pnl": 1020.480503,
+      "strat1_pnl": 1020.480503,
+      "strat2_pnl": 578.19271118,
+      "cum_benchmark": 2654.161807,
+      "cum_strat1": 2155.74823,
+      "cum_strat2": 3423.5132166000008
+    },
+    {
+      "date_utc": "2024-01-03",
+      "benchmark_pnl": 814.704701,
+      "strat1_pnl": 502.59664399999997,
+      "strat2_pnl": 1140.5865814,
+      "cum_benchmark": 3468.866508,
+      "cum_strat1": 2658.3448740000003,
+      "cum_strat2": 4564.099798000001
+    },
+    {
+      "date_utc": "2024-01-04",
+      "benchmark_pnl": 285.107453,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 387.74613608000004,
+      "cum_benchmark": 3753.973961,
+      "cum_strat1": 2658.3448740000003,
+      "cum_strat2": 4951.845934080001
+    },
+    {
+      "date_utc": "2024-01-05",
+      "benchmark_pnl": 14.615776000000018,
+      "strat1_pnl": 179.52736000000002,
+      "strat2_pnl": 213.55527104,
+      "cum_benchmark": 3768.5897370000002,
+      "cum_strat1": 2837.8722340000004,
+      "cum_strat2": 5165.401205120001
+    },
+    {
+      "date_utc": "2024-01-06",
+      "benchmark_pnl": -453.558516,
+      "strat1_pnl": -306.228808,
+      "strat2_pnl": -635.9593143999999,
+      "cum_benchmark": 3315.031221,
+      "cum_strat1": 2531.6434260000005,
+      "cum_strat2": 4529.441890720001
+    },
+    {
+      "date_utc": "2024-01-07",
+      "benchmark_pnl": -589.5193899999999,
+      "strat1_pnl": -839.617486,
+      "strat2_pnl": -1040.3809437999998,
+      "cum_benchmark": 2725.5118310000003,
+      "cum_strat1": 1692.0259400000004,
+      "cum_strat2": 3489.060946920001
+    },
+    {
+      "date_utc": "2024-01-08",
+      "benchmark_pnl": 341.160131,
+      "strat1_pnl": -5.621908000000005,
+      "strat2_pnl": 924.1435733,
+      "cum_benchmark": 3066.6719620000003,
+      "cum_strat1": 1686.4040320000004,
+      "cum_strat2": 4413.204520220001
+    },
+    {
+      "date_utc": "2024-01-09",
+      "benchmark_pnl": -3736.664583,
+      "strat1_pnl": 337.72577,
+      "strat2_pnl": -3661.5691756,
+      "cum_benchmark": -669.9926209999999,
+      "cum_strat1": 2024.1298020000004,
+      "cum_strat2": 751.6353446200005
+    },
+    {
+      "date_utc": "2024-01-10",
+      "benchmark_pnl": 1032.966932,
+      "strat1_pnl": 298.165879,
+      "strat2_pnl": 1193.62098808,
+      "cum_benchmark": 362.97431100000017,
+      "cum_strat1": 2322.2956810000005,
+      "cum_strat2": 1945.2563327000005
+    },
+    {
+      "date_utc": "2024-01-11",
+      "benchmark_pnl": -342.985034,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": -736.26242448,
+      "cum_benchmark": 19.989277000000186,
+      "cum_strat1": 2322.2956810000005,
+      "cum_strat2": 1208.9939082200003
+    },
+    {
+      "date_utc": "2024-01-12",
+      "benchmark_pnl": -1790.004944,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": -2541.80702048,
+      "cum_benchmark": -1770.015667,
+      "cum_strat1": 2322.2956810000005,
+      "cum_strat2": -1332.8131122599998
+    },
+    {
+      "date_utc": "2024-01-15",
+      "benchmark_pnl": 1092.482122,
+      "strat1_pnl": 1026.501922,
+      "strat2_pnl": 1136.18140688,
+      "cum_benchmark": -677.533545,
+      "cum_strat1": 3348.7976030000004,
+      "cum_strat2": -196.63170537999986
+    },
+    {
+      "date_utc": "2024-01-16",
+      "benchmark_pnl": -3198.1815779999997,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": -4116.41873616,
+      "cum_benchmark": -3875.715123,
+      "cum_strat1": 3348.7976030000004,
+      "cum_strat2": -4313.050441539999
+    },
+    {
+      "date_utc": "2024-01-17",
+      "benchmark_pnl": 772.655689,
+      "strat1_pnl": 846.032043,
+      "strat2_pnl": 956.5373684,
+      "cum_benchmark": -3103.059434,
+      "cum_strat1": 4194.829646,
+      "cum_strat2": -3356.513073139999
+    },
+    {
+      "date_utc": "2024-01-18",
+      "benchmark_pnl": -316.28204500000004,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": -449.8285191000001,
+      "cum_benchmark": -3419.3414789999997,
+      "cum_strat1": 4194.829646,
+      "cum_strat2": -3806.341592239999
+    },
+    {
+      "date_utc": "2024-01-19",
+      "benchmark_pnl": -271.39869000000004,
+      "strat1_pnl": -283.15104,
+      "strat2_pnl": -258.79185172000007,
+      "cum_benchmark": -3690.7401689999997,
+      "cum_strat1": 3911.678606,
+      "cum_strat2": -4065.133443959999
+    },
+    {
+      "date_utc": "2024-01-20",
+      "benchmark_pnl": 391.200966,
+      "strat1_pnl": 198.961608,
+      "strat2_pnl": 410.31631856,
+      "cum_benchmark": -3299.539203,
+      "cum_strat1": 4110.640214,
+      "cum_strat2": -3654.817125399999
+    },
+    {
+      "date_utc": "2024-01-21",
+      "benchmark_pnl": 208.72755099999998,
+      "strat1_pnl": -98.617202,
+      "strat2_pnl": 292.15939048000007,
+      "cum_benchmark": -3090.811652,
+      "cum_strat1": 4012.023012,
+      "cum_strat2": -3362.657734919999
+    },
+    {
+      "date_utc": "2024-01-22",
+      "benchmark_pnl": 1166.9134080000001,
+      "strat1_pnl": 1166.9134080000001,
+      "strat2_pnl": 1135.1979948,
+      "cum_benchmark": -1923.8982439999997,
+      "cum_strat1": 5178.93642,
+      "cum_strat2": -2227.459740119999
+    },
+    {
+      "date_utc": "2024-01-23",
+      "benchmark_pnl": -3002.84111,
+      "strat1_pnl": -2040.1022874999999,
+      "strat2_pnl": -3002.84111,
+      "cum_benchmark": -4926.739353999999,
+      "cum_strat1": 3138.8341325,
+      "cum_strat2": -5230.300850119998
+    },
+    {
+      "date_utc": "2024-01-24",
+      "benchmark_pnl": -174.757435,
+      "strat1_pnl": -174.757435,
+      "strat2_pnl": -170.40852976000002,
+      "cum_benchmark": -5101.496788999999,
+      "cum_strat1": 2964.0766975,
+      "cum_strat2": -5400.709379879999
+    },
+    {
+      "date_utc": "2024-01-25",
+      "benchmark_pnl": -3003.429385,
+      "strat1_pnl": -1501.7146925,
+      "strat2_pnl": -3123.5665604,
+      "cum_benchmark": -8104.926173999998,
+      "cum_strat1": 1462.3620050000002,
+      "cum_strat2": -8524.275940279998
+    },
+    {
+      "date_utc": "2024-01-28",
+      "benchmark_pnl": -1993.222618,
+      "strat1_pnl": -955.6576464999999,
+      "strat2_pnl": -2161.32558968,
+      "cum_benchmark": -10098.148791999998,
+      "cum_strat1": 506.70435850000024,
+      "cum_strat2": -10685.601529959999
+    },
+    {
+      "date_utc": "2024-01-29",
+      "benchmark_pnl": -36.269769,
+      "strat1_pnl": 1.71544,
+      "strat2_pnl": -16.539333099999993,
+      "cum_benchmark": -10134.418560999999,
+      "cum_strat1": 508.41979850000024,
+      "cum_strat2": -10702.140863059998
+    },
+    {
+      "date_utc": "2024-01-30",
+      "benchmark_pnl": -935.5097989999999,
+      "strat1_pnl": 26.616468999999995,
+      "strat2_pnl": -1147.91846162,
+      "cum_benchmark": -11069.928359999998,
+      "cum_strat1": 535.0362675000002,
+      "cum_strat2": -11850.059324679998
+    },
+    {
+      "date_utc": "2024-01-31",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": -11069.928359999998,
+      "cum_strat1": 535.0362675000002,
+      "cum_strat2": -11850.059324679998
+    },
+    {
+      "date_utc": "2024-02-01",
+      "benchmark_pnl": 51.71156399999999,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 12.674099039999998,
+      "cum_benchmark": -11018.216795999999,
+      "cum_strat1": 535.0362675000002,
+      "cum_strat2": -11837.385225639999
+    },
+    {
+      "date_utc": "2024-02-02",
+      "benchmark_pnl": 398.834586,
+      "strat1_pnl": 448.161245,
+      "strat2_pnl": 575.21806704,
+      "cum_benchmark": -10619.382209999998,
+      "cum_strat1": 983.1975125000002,
+      "cum_strat2": -11262.1671586
+    },
+    {
+      "date_utc": "2024-02-03",
+      "benchmark_pnl": 276.81040499999995,
+      "strat1_pnl": -35.883988,
+      "strat2_pnl": 318.87307439999995,
+      "cum_benchmark": -10342.571804999998,
+      "cum_strat1": 947.3135245000002,
+      "cum_strat2": -10943.294084199999
+    },
+    {
+      "date_utc": "2024-02-04",
+      "benchmark_pnl": 22.382425999999985,
+      "strat1_pnl": 41.465032,
+      "strat2_pnl": 46.98936359999992,
+      "cum_benchmark": -10320.189378999998,
+      "cum_strat1": 988.7785565000001,
+      "cum_strat2": -10896.3047206
+    },
+    {
+      "date_utc": "2024-02-05",
+      "benchmark_pnl": -338.450977,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": -517.9881084,
+      "cum_benchmark": -10658.640355999998,
+      "cum_strat1": 988.7785565000001,
+      "cum_strat2": -11414.292829
+    },
+    {
+      "date_utc": "2024-02-06",
+      "benchmark_pnl": 308.24057000000005,
+      "strat1_pnl": 241.24212,
+      "strat2_pnl": 516.5725976800001,
+      "cum_benchmark": -10350.399785999998,
+      "cum_strat1": 1230.0206765000003,
+      "cum_strat2": -10897.72023132
+    },
+    {
+      "date_utc": "2024-02-07",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": -10350.399785999998,
+      "cum_strat1": 1230.0206765000003,
+      "cum_strat2": -10897.72023132
+    },
+    {
+      "date_utc": "2024-02-08",
+      "benchmark_pnl": 770.756024,
+      "strat1_pnl": 770.756024,
+      "strat2_pnl": 933.0280636800001,
+      "cum_benchmark": -9579.643761999998,
+      "cum_strat1": 2000.7767005000003,
+      "cum_strat2": -9964.69216764
+    },
+    {
+      "date_utc": "2024-02-11",
+      "benchmark_pnl": 983.443176,
+      "strat1_pnl": 981.61044,
+      "strat2_pnl": 925.2409636799999,
+      "cum_benchmark": -8596.200585999997,
+      "cum_strat1": 2982.3871405000004,
+      "cum_strat2": -9039.45120396
+    },
+    {
+      "date_utc": "2024-02-12",
+      "benchmark_pnl": 913.8817869999998,
+      "strat1_pnl": 373.544,
+      "strat2_pnl": 3798.6259969999996,
+      "cum_benchmark": -7682.318798999997,
+      "cum_strat1": 3355.9311405000003,
+      "cum_strat2": -5240.82520696
+    },
+    {
+      "date_utc": "2024-02-13",
+      "benchmark_pnl": 750.740554,
+      "strat1_pnl": 750.740554,
+      "strat2_pnl": 1186.17007532,
+      "cum_benchmark": -6931.578244999997,
+      "cum_strat1": 4106.671694500001,
+      "cum_strat2": -4054.65513164
+    },
+    {
+      "date_utc": "2024-02-14",
+      "benchmark_pnl": 3755.331389,
+      "strat1_pnl": 3755.331389,
+      "strat2_pnl": 4648.99593572,
+      "cum_benchmark": -3176.246855999997,
+      "cum_strat1": 7862.003083500001,
+      "cum_strat2": 594.3408040799995
+    },
+    {
+      "date_utc": "2024-02-15",
+      "benchmark_pnl": 2058.794457,
+      "strat1_pnl": 1803.998196,
+      "strat2_pnl": 4107.9105612,
+      "cum_benchmark": -1117.452398999997,
+      "cum_strat1": 9666.0012795,
+      "cum_strat2": 4702.25136528
+    },
+    {
+      "date_utc": "2024-02-16",
+      "benchmark_pnl": 5516.133391,
+      "strat1_pnl": 5389.084804,
+      "strat2_pnl": 4712.99594512,
+      "cum_benchmark": 4398.680992000003,
+      "cum_strat1": 15055.0860835,
+      "cum_strat2": 9415.2473104
+    },
+    {
+      "date_utc": "2024-02-17",
+      "benchmark_pnl": 1896.692243,
+      "strat1_pnl": 518.647618,
+      "strat2_pnl": 1808.1699301600001,
+      "cum_benchmark": 6295.373235000003,
+      "cum_strat1": 15573.733701500001,
+      "cum_strat2": 11223.41724056
+    },
+    {
+      "date_utc": "2024-02-18",
+      "benchmark_pnl": 152.18482999999986,
+      "strat1_pnl": 152.18482999999986,
+      "strat2_pnl": 91.20750479999984,
+      "cum_benchmark": 6447.558065000003,
+      "cum_strat1": 15725.918531500001,
+      "cum_strat2": 11314.62474536
+    },
+    {
+      "date_utc": "2024-02-19",
+      "benchmark_pnl": 4653.534467,
+      "strat1_pnl": 2610.422524,
+      "strat2_pnl": 6355.1302305,
+      "cum_benchmark": 11101.092532000002,
+      "cum_strat1": 18336.3410555,
+      "cum_strat2": 17669.75497586
+    },
+    {
+      "date_utc": "2024-02-20",
+      "benchmark_pnl": 2927.86292,
+      "strat1_pnl": 2927.86292,
+      "strat2_pnl": 3746.7311151999997,
+      "cum_benchmark": 14028.955452000002,
+      "cum_strat1": 21264.2039755,
+      "cum_strat2": 21416.48609106
+    },
+    {
+      "date_utc": "2024-02-21",
+      "benchmark_pnl": 4665.31235,
+      "strat1_pnl": 4665.31235,
+      "strat2_pnl": 5510.9951348,
+      "cum_benchmark": 18694.267802000002,
+      "cum_strat1": 25929.5163255,
+      "cum_strat2": 26927.48122586
+    },
+    {
+      "date_utc": "2024-02-22",
+      "benchmark_pnl": 2506.1442199999997,
+      "strat1_pnl": 2506.1479999999997,
+      "strat2_pnl": 2605.2152215999995,
+      "cum_benchmark": 21200.412022,
+      "cum_strat1": 28435.6643255,
+      "cum_strat2": 29532.69644746
+    },
+    {
+      "date_utc": "2024-02-25",
+      "benchmark_pnl": -30.7705,
+      "strat1_pnl": -30.7705,
+      "strat2_pnl": -16.00066,
+      "cum_benchmark": 21169.641522,
+      "cum_strat1": 28404.893825500003,
+      "cum_strat2": 29516.695787459998
+    },
+    {
+      "date_utc": "2024-02-26",
+      "benchmark_pnl": 4416.8473,
+      "strat1_pnl": 4416.8473,
+      "strat2_pnl": 2908.8844040000004,
+      "cum_benchmark": 25586.488822000003,
+      "cum_strat1": 32821.741125500004,
+      "cum_strat2": 32425.580191459998
+    },
+    {
+      "date_utc": "2024-02-27",
+      "benchmark_pnl": 1218.283893,
+      "strat1_pnl": 1050.883893,
+      "strat2_pnl": 1661.4295678600001,
+      "cum_benchmark": 26804.772715000003,
+      "cum_strat1": 33872.6250185,
+      "cum_strat2": 34087.00975932
+    },
+    {
+      "date_utc": "2024-02-28",
+      "benchmark_pnl": 6697.596123,
+      "strat1_pnl": 6697.596123,
+      "strat2_pnl": 4954.74041548,
+      "cum_benchmark": 33502.368838,
+      "cum_strat1": 40570.221141500006,
+      "cum_strat2": 39041.7501748
+    },
+    {
+      "date_utc": "2024-02-29",
+      "benchmark_pnl": 8514.226523,
+      "strat1_pnl": 8036.619323,
+      "strat2_pnl": 13090.3473932,
+      "cum_benchmark": 42016.595361,
+      "cum_strat1": 48606.840464500005,
+      "cum_strat2": 52132.097568
+    },
+    {
+      "date_utc": "2024-03-01",
+      "benchmark_pnl": 5136.741063,
+      "strat1_pnl": 5136.741063,
+      "strat2_pnl": 6308.5414212000005,
+      "cum_benchmark": 47153.336424,
+      "cum_strat1": 53743.581527500006,
+      "cum_strat2": 58440.6389892
+    },
+    {
+      "date_utc": "2024-03-02",
+      "benchmark_pnl": 114.550367,
+      "strat1_pnl": 114.550367,
+      "strat2_pnl": 81.94823840000001,
+      "cum_benchmark": 47267.886791000004,
+      "cum_strat1": 53858.13189450001,
+      "cum_strat2": 58522.5872276
+    },
+    {
+      "date_utc": "2024-03-03",
+      "benchmark_pnl": 8361.100414999999,
+      "strat1_pnl": 7551.259375,
+      "strat2_pnl": 9490.88287034,
+      "cum_benchmark": 55628.987206000005,
+      "cum_strat1": 61409.39126950001,
+      "cum_strat2": 68013.47009794001
+    },
+    {
+      "date_utc": "2024-03-04",
+      "benchmark_pnl": 34033.091237,
+      "strat1_pnl": 23969.851308,
+      "strat2_pnl": 31506.69313972,
+      "cum_benchmark": 89662.078443,
+      "cum_strat1": 85379.24257750002,
+      "cum_strat2": 99520.16323766
+    },
+    {
+      "date_utc": "2024-03-05",
+      "benchmark_pnl": 17943.899482,
+      "strat1_pnl": 16749.766791,
+      "strat2_pnl": 26334.5537636,
+      "cum_benchmark": 107605.97792500001,
+      "cum_strat1": 102129.00936850002,
+      "cum_strat2": 125854.71700126
+    },
+    {
+      "date_utc": "2024-03-06",
+      "benchmark_pnl": 2428.6220329999996,
+      "strat1_pnl": 2428.6220329999996,
+      "strat2_pnl": 2457.4959395,
+      "cum_benchmark": 110034.599958,
+      "cum_strat1": 104557.63140150002,
+      "cum_strat2": 128312.21294076
+    },
+    {
+      "date_utc": "2024-03-07",
+      "benchmark_pnl": 103.028932,
+      "strat1_pnl": 103.028932,
+      "strat2_pnl": 37.09041552,
+      "cum_benchmark": 110137.62889,
+      "cum_strat1": 104660.66033350003,
+      "cum_strat2": 128349.30335628
+    },
+    {
+      "date_utc": "2024-03-08",
+      "benchmark_pnl": 5304.005241,
+      "strat1_pnl": 3359.659621,
+      "strat2_pnl": 6674.811997180001,
+      "cum_benchmark": 115441.63413100001,
+      "cum_strat1": 108020.31995450002,
+      "cum_strat2": 135024.11535346
+    },
+    {
+      "date_utc": "2024-03-09",
+      "benchmark_pnl": 12083.821487,
+      "strat1_pnl": 3627.144907,
+      "strat2_pnl": 5914.07547976,
+      "cum_benchmark": 127525.455618,
+      "cum_strat1": 111647.46486150002,
+      "cum_strat2": 140938.19083322
+    },
+    {
+      "date_utc": "2024-03-10",
+      "benchmark_pnl": -786.5406,
+      "strat1_pnl": -786.5406,
+      "strat2_pnl": -330.347052,
+      "cum_benchmark": 126738.91501800001,
+      "cum_strat1": 110860.92426150003,
+      "cum_strat2": 140607.84378122
+    },
+    {
+      "date_utc": "2024-03-11",
+      "benchmark_pnl": 3588.1794950000003,
+      "strat1_pnl": 1567.72619,
+      "strat2_pnl": 3298.4341414,
+      "cum_benchmark": 130327.09451300002,
+      "cum_strat1": 112428.65045150003,
+      "cum_strat2": 143906.27792262
+    },
+    {
+      "date_utc": "2024-03-12",
+      "benchmark_pnl": 3039.166,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 4923.448920000001,
+      "cum_benchmark": 133366.26051300002,
+      "cum_strat1": 112428.65045150003,
+      "cum_strat2": 148829.72684262
+    },
+    {
+      "date_utc": "2024-03-13",
+      "benchmark_pnl": 65.480454,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 106.07833547999999,
+      "cum_benchmark": 133431.74096700002,
+      "cum_strat1": 112428.65045150003,
+      "cum_strat2": 148935.8051781
+    },
+    {
+      "date_utc": "2024-03-14",
+      "benchmark_pnl": 7398.820138,
+      "strat1_pnl": 1739.30162,
+      "strat2_pnl": 13021.92344288,
+      "cum_benchmark": 140830.56110500003,
+      "cum_strat1": 114167.95207150003,
+      "cum_strat2": 161957.72862098002
+    },
+    {
+      "date_utc": "2024-03-15",
+      "benchmark_pnl": 2238.078891,
+      "strat1_pnl": 2238.078891,
+      "strat2_pnl": 1044.82213554,
+      "cum_benchmark": 143068.63999600004,
+      "cum_strat1": 116406.03096250002,
+      "cum_strat2": 163002.55075652
+    },
+    {
+      "date_utc": "2024-03-16",
+      "benchmark_pnl": 228.57984,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 370.2993408,
+      "cum_benchmark": 143297.21983600003,
+      "cum_strat1": 116406.03096250002,
+      "cum_strat2": 163372.85009732
+    },
+    {
+      "date_utc": "2024-03-17",
+      "benchmark_pnl": 715.613255,
+      "strat1_pnl": 212.3193,
+      "strat2_pnl": 1045.2803221,
+      "cum_benchmark": 144012.83309100004,
+      "cum_strat1": 116618.35026250003,
+      "cum_strat2": 164418.13041942002
+    },
+    {
+      "date_utc": "2024-03-18",
+      "benchmark_pnl": 1244.6384,
+      "strat1_pnl": 1244.6384,
+      "strat2_pnl": 1916.743136,
+      "cum_benchmark": 145257.47149100003,
+      "cum_strat1": 117862.98866250002,
+      "cum_strat2": 166334.87355542002
+    },
+    {
+      "date_utc": "2024-03-19",
+      "benchmark_pnl": 5762.903096,
+      "strat1_pnl": 5762.903096,
+      "strat2_pnl": 6551.5614542,
+      "cum_benchmark": 151020.37458700003,
+      "cum_strat1": 123625.89175850002,
+      "cum_strat2": 172886.43500962004
+    },
+    {
+      "date_utc": "2024-03-20",
+      "benchmark_pnl": 3664.5375510000003,
+      "strat1_pnl": 2857.1796750000003,
+      "strat2_pnl": 3410.22085548,
+      "cum_benchmark": 154684.912138,
+      "cum_strat1": 126483.07143350002,
+      "cum_strat2": 176296.65586510004
+    },
+    {
+      "date_utc": "2024-03-23",
+      "benchmark_pnl": 1297.0184769999998,
+      "strat1_pnl": 1297.0184769999998,
+      "strat2_pnl": 700.38997758,
+      "cum_benchmark": 155981.93061500002,
+      "cum_strat1": 127780.08991050003,
+      "cum_strat2": 176997.04584268003
+    },
+    {
+      "date_utc": "2024-03-25",
+      "benchmark_pnl": 2460.193708,
+      "strat1_pnl": 1157.27728,
+      "strat2_pnl": 3690.290562,
+      "cum_benchmark": 158442.12432300003,
+      "cum_strat1": 128937.36719050002,
+      "cum_strat2": 180687.33640468004
+    },
+    {
+      "date_utc": "2024-03-26",
+      "benchmark_pnl": 2115.794433,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 3402.04398214,
+      "cum_benchmark": 160557.91875600003,
+      "cum_strat1": 128937.36719050002,
+      "cum_strat2": 184089.38038682003
+    },
+    {
+      "date_utc": "2024-03-27",
+      "benchmark_pnl": 93.24602,
+      "strat1_pnl": -38.76534,
+      "strat2_pnl": 113.10844279999999,
+      "cum_benchmark": 160651.16477600002,
+      "cum_strat1": 128898.60185050002,
+      "cum_strat2": 184202.48882962004
+    },
+    {
+      "date_utc": "2024-03-28",
+      "benchmark_pnl": 1110.948412,
+      "strat1_pnl": 227.85100799999998,
+      "strat2_pnl": 1504.0962496,
+      "cum_benchmark": 161762.11318800002,
+      "cum_strat1": 129126.45285850002,
+      "cum_strat2": 185706.58507922004
+    },
+    {
+      "date_utc": "2024-03-29",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 161762.11318800002,
+      "cum_strat1": 129126.45285850002,
+      "cum_strat2": 185706.58507922004
+    },
+    {
+      "date_utc": "2024-03-30",
+      "benchmark_pnl": 1100.57514,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 1650.8627099999999,
+      "cum_benchmark": 162862.68832800002,
+      "cum_strat1": 129126.45285850002,
+      "cum_strat2": 187357.44778922002
+    },
+    {
+      "date_utc": "2024-03-31",
+      "benchmark_pnl": 913.627084,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 1369.5996870000001,
+      "cum_benchmark": 163776.31541200003,
+      "cum_strat1": 129126.45285850002,
+      "cum_strat2": 188727.04747622003
+    },
+    {
+      "date_utc": "2024-04-01",
+      "benchmark_pnl": 2773.532459,
+      "strat1_pnl": 2430.868657,
+      "strat2_pnl": 4428.454253620001,
+      "cum_benchmark": 166549.84787100003,
+      "cum_strat1": 131557.32151550002,
+      "cum_strat2": 193155.50172984003
+    },
+    {
+      "date_utc": "2024-04-02",
+      "benchmark_pnl": 617.35082,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 278.2135216,
+      "cum_benchmark": 167167.19869100003,
+      "cum_strat1": 131557.32151550002,
+      "cum_strat2": 193433.71525144004
+    },
+    {
+      "date_utc": "2024-04-03",
+      "benchmark_pnl": 126.7884,
+      "strat1_pnl": 126.7884,
+      "strat2_pnl": 180.039528,
+      "cum_benchmark": 167293.98709100002,
+      "cum_strat1": 131684.1099155,
+      "cum_strat2": 193613.75477944003
+    },
+    {
+      "date_utc": "2024-04-04",
+      "benchmark_pnl": 965.5522159999999,
+      "strat1_pnl": 965.5522159999999,
+      "strat2_pnl": 1351.7731024,
+      "cum_benchmark": 168259.53930700003,
+      "cum_strat1": 132649.66213150002,
+      "cum_strat2": 194965.52788184004
+    },
+    {
+      "date_utc": "2024-04-05",
+      "benchmark_pnl": 9740.93209,
+      "strat1_pnl": 5296.433789,
+      "strat2_pnl": 10235.05467304,
+      "cum_benchmark": 178000.47139700002,
+      "cum_strat1": 137946.09592050003,
+      "cum_strat2": 205200.58255488003
+    },
+    {
+      "date_utc": "2024-04-06",
+      "benchmark_pnl": 236.33513399999998,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 354.502701,
+      "cum_benchmark": 178236.806531,
+      "cum_strat1": 137946.09592050003,
+      "cum_strat2": 205555.08525588003
+    },
+    {
+      "date_utc": "2024-04-07",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 178236.806531,
+      "cum_strat1": 137946.09592050003,
+      "cum_strat2": 205555.08525588003
+    },
+    {
+      "date_utc": "2024-04-08",
+      "benchmark_pnl": 1218.4267,
+      "strat1_pnl": 1218.4267,
+      "strat2_pnl": 584.8448159999999,
+      "cum_benchmark": 179455.23323100002,
+      "cum_strat1": 139164.52262050004,
+      "cum_strat2": 206139.93007188002
+    },
+    {
+      "date_utc": "2024-04-09",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 179455.23323100002,
+      "cum_strat1": 139164.52262050004,
+      "cum_strat2": 206139.93007188002
+    },
+    {
+      "date_utc": "2024-04-10",
+      "benchmark_pnl": 5207.443414,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 2707.03252088,
+      "cum_benchmark": 184662.67664500003,
+      "cum_strat1": 139164.52262050004,
+      "cum_strat2": 208846.96259276
+    },
+    {
+      "date_utc": "2024-04-11",
+      "benchmark_pnl": 389.743164,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 592.40960928,
+      "cum_benchmark": 185052.41980900004,
+      "cum_strat1": 139164.52262050004,
+      "cum_strat2": 209439.37220204002
+    },
+    {
+      "date_utc": "2024-04-12",
+      "benchmark_pnl": 4960.4749249999995,
+      "strat1_pnl": 4960.4749249999995,
+      "strat2_pnl": 7221.91374658,
+      "cum_benchmark": 190012.89473400003,
+      "cum_strat1": 144124.99754550002,
+      "cum_strat2": 216661.28594862
+    },
+    {
+      "date_utc": "2024-04-13",
+      "benchmark_pnl": -35458.224649,
+      "strat1_pnl": 1107.760791,
+      "strat2_pnl": -51059.84349456,
+      "cum_benchmark": 154554.67008500002,
+      "cum_strat1": 145232.75833650003,
+      "cum_strat2": 165601.44245406002
+    },
+    {
+      "date_utc": "2024-04-14",
+      "benchmark_pnl": 1733.90606,
+      "strat1_pnl": 1733.90606,
+      "strat2_pnl": 2124.9867808,
+      "cum_benchmark": 156288.57614500003,
+      "cum_strat1": 146966.66439650004,
+      "cum_strat2": 167726.42923486003
+    },
+    {
+      "date_utc": "2024-04-15",
+      "benchmark_pnl": 3631.10099,
+      "strat1_pnl": 3631.10099,
+      "strat2_pnl": 2967.7725548000003,
+      "cum_benchmark": 159919.67713500003,
+      "cum_strat1": 150597.76538650005,
+      "cum_strat2": 170694.20178966003
+    },
+    {
+      "date_utc": "2024-04-16",
+      "benchmark_pnl": 1299.327011,
+      "strat1_pnl": 1299.327011,
+      "strat2_pnl": 1689.1251143000002,
+      "cum_benchmark": 161219.00414600002,
+      "cum_strat1": 151897.09239750003,
+      "cum_strat2": 172383.32690396003
+    },
+    {
+      "date_utc": "2024-04-17",
+      "benchmark_pnl": 2441.4683999999997,
+      "strat1_pnl": 2441.4683999999997,
+      "strat2_pnl": 1611.3691440000002,
+      "cum_benchmark": 163660.47254600003,
+      "cum_strat1": 154338.56079750005,
+      "cum_strat2": 173994.69604796002
+    },
+    {
+      "date_utc": "2024-04-18",
+      "benchmark_pnl": 1509.898976,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 1721.2848326399999,
+      "cum_benchmark": 165170.37152200003,
+      "cum_strat1": 154338.56079750005,
+      "cum_strat2": 175715.98088060002
+    },
+    {
+      "date_utc": "2024-04-19",
+      "benchmark_pnl": 436.546486,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 576.24136152,
+      "cum_benchmark": 165606.91800800004,
+      "cum_strat1": 154338.56079750005,
+      "cum_strat2": 176292.22224212
+    },
+    {
+      "date_utc": "2024-04-20",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 165606.91800800004,
+      "cum_strat1": 154338.56079750005,
+      "cum_strat2": 176292.22224212
+    },
+    {
+      "date_utc": "2024-04-21",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 165606.91800800004,
+      "cum_strat1": 154338.56079750005,
+      "cum_strat2": 176292.22224212
+    },
+    {
+      "date_utc": "2024-04-22",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 165606.91800800004,
+      "cum_strat1": 154338.56079750005,
+      "cum_strat2": 176292.22224212
+    },
+    {
+      "date_utc": "2024-04-23",
+      "benchmark_pnl": 1119.536196,
+      "strat1_pnl": 360.32138,
+      "strat2_pnl": 1458.19502952,
+      "cum_benchmark": 166726.45420400004,
+      "cum_strat1": 154698.88217750005,
+      "cum_strat2": 177750.41727164
+    },
+    {
+      "date_utc": "2024-04-24",
+      "benchmark_pnl": 279.185907,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 402.02770608,
+      "cum_benchmark": 167005.64011100004,
+      "cum_strat1": 154698.88217750005,
+      "cum_strat2": 178152.44497772
+    },
+    {
+      "date_utc": "2024-04-25",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 167005.64011100004,
+      "cum_strat1": 154698.88217750005,
+      "cum_strat2": 178152.44497772
+    },
+    {
+      "date_utc": "2024-04-26",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 167005.64011100004,
+      "cum_strat1": 154698.88217750005,
+      "cum_strat2": 178152.44497772
+    },
+    {
+      "date_utc": "2024-04-27",
+      "benchmark_pnl": 4281.488139,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 5737.194106260001,
+      "cum_benchmark": 171287.12825000004,
+      "cum_strat1": 154698.88217750005,
+      "cum_strat2": 183889.63908398
+    },
+    {
+      "date_utc": "2024-04-28",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 171287.12825000004,
+      "cum_strat1": 154698.88217750005,
+      "cum_strat2": 183889.63908398
+    },
+    {
+      "date_utc": "2024-04-29",
+      "benchmark_pnl": 526.933836,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 347.77633176,
+      "cum_benchmark": 171814.06208600005,
+      "cum_strat1": 154698.88217750005,
+      "cum_strat2": 184237.41541574
+    },
+    {
+      "date_utc": "2024-04-30",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 171814.06208600005,
+      "cum_strat1": 154698.88217750005,
+      "cum_strat2": 184237.41541574
+    },
+    {
+      "date_utc": "2024-05-01",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 171814.06208600005,
+      "cum_strat1": 154698.88217750005,
+      "cum_strat2": 184237.41541574
+    },
+    {
+      "date_utc": "2024-05-03",
+      "benchmark_pnl": 5306.017045,
+      "strat1_pnl": 5312.939335,
+      "strat2_pnl": 5092.6672848,
+      "cum_benchmark": 177120.07913100003,
+      "cum_strat1": 160011.82151250006,
+      "cum_strat2": 189330.08270054
+    },
+    {
+      "date_utc": "2024-05-04",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 177120.07913100003,
+      "cum_strat1": 160011.82151250006,
+      "cum_strat2": 189330.08270054
+    },
+    {
+      "date_utc": "2024-05-05",
+      "benchmark_pnl": 0.916,
+      "strat1_pnl": 0.916,
+      "strat2_pnl": 0.56792,
+      "cum_benchmark": 177120.99513100003,
+      "cum_strat1": 160012.73751250005,
+      "cum_strat2": 189330.65062054
+    },
+    {
+      "date_utc": "2024-05-06",
+      "benchmark_pnl": 968.59038,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 561.7824204,
+      "cum_benchmark": 178089.58551100004,
+      "cum_strat1": 160012.73751250005,
+      "cum_strat2": 189892.43304094
+    },
+    {
+      "date_utc": "2024-05-07",
+      "benchmark_pnl": 883.537693,
+      "strat1_pnl": 227.320653,
+      "strat2_pnl": 766.45699072,
+      "cum_benchmark": 178973.12320400003,
+      "cum_strat1": 160240.05816550006,
+      "cum_strat2": 190658.89003166
+    },
+    {
+      "date_utc": "2024-05-08",
+      "benchmark_pnl": 1.56576,
+      "strat1_pnl": 1.56576,
+      "strat2_pnl": -0.6498911999999999,
+      "cum_benchmark": 178974.68896400003,
+      "cum_strat1": 160241.62392550005,
+      "cum_strat2": 190658.24014046
+    },
+    {
+      "date_utc": "2024-05-09",
+      "benchmark_pnl": 1147.5958560000001,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 1262.3554416000002,
+      "cum_benchmark": 180122.28482000003,
+      "cum_strat1": 160241.62392550005,
+      "cum_strat2": 191920.59558206
+    },
+    {
+      "date_utc": "2024-05-10",
+      "benchmark_pnl": 2101.741695,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 1429.1843526,
+      "cum_benchmark": 182224.02651500003,
+      "cum_strat1": 160241.62392550005,
+      "cum_strat2": 193349.77993465998
+    },
+    {
+      "date_utc": "2024-05-11",
+      "benchmark_pnl": 251.604742,
+      "strat1_pnl": 251.604742,
+      "strat2_pnl": 266.70102651999997,
+      "cum_benchmark": 182475.63125700003,
+      "cum_strat1": 160493.22866750005,
+      "cum_strat2": 193616.48096117997
+    },
+    {
+      "date_utc": "2024-05-12",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 182475.63125700003,
+      "cum_strat1": 160493.22866750005,
+      "cum_strat2": 193616.48096117997
+    },
+    {
+      "date_utc": "2024-05-13",
+      "benchmark_pnl": 2136.853859,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 2436.0133992599995,
+      "cum_benchmark": 184612.48511600003,
+      "cum_strat1": 160493.22866750005,
+      "cum_strat2": 196052.49436043997
+    },
+    {
+      "date_utc": "2024-05-14",
+      "benchmark_pnl": 1150.5233050000002,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 782.3558474000001,
+      "cum_benchmark": 185763.00842100004,
+      "cum_strat1": 160493.22866750005,
+      "cum_strat2": 196834.85020783998
+    },
+    {
+      "date_utc": "2024-05-15",
+      "benchmark_pnl": 948.9705819999999,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 1201.43114336,
+      "cum_benchmark": 186711.97900300004,
+      "cum_strat1": 160493.22866750005,
+      "cum_strat2": 198036.28135119998
+    },
+    {
+      "date_utc": "2024-05-16",
+      "benchmark_pnl": 214.5898,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 128.75387999999998,
+      "cum_benchmark": 186926.56880300003,
+      "cum_strat1": 160493.22866750005,
+      "cum_strat2": 198165.0352312
+    },
+    {
+      "date_utc": "2024-05-18",
+      "benchmark_pnl": 3522.3946610000003,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 5042.61790218,
+      "cum_benchmark": 190448.96346400003,
+      "cum_strat1": 160493.22866750005,
+      "cum_strat2": 203207.65313338
+    },
+    {
+      "date_utc": "2024-05-19",
+      "benchmark_pnl": -74.818442,
+      "strat1_pnl": -74.818442,
+      "strat2_pnl": -107.73855647999999,
+      "cum_benchmark": 190374.14502200004,
+      "cum_strat1": 160418.41022550006,
+      "cum_strat2": 203099.9145769
+    },
+    {
+      "date_utc": "2024-05-20",
+      "benchmark_pnl": 7289.397571999999,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 10627.2107832,
+      "cum_benchmark": 197663.54259400003,
+      "cum_strat1": 160418.41022550006,
+      "cum_strat2": 213727.12536009998
+    },
+    {
+      "date_utc": "2024-05-21",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 197663.54259400003,
+      "cum_strat1": 160418.41022550006,
+      "cum_strat2": 213727.12536009998
+    },
+    {
+      "date_utc": "2024-05-22",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 197663.54259400003,
+      "cum_strat1": 160418.41022550006,
+      "cum_strat2": 213727.12536009998
+    },
+    {
+      "date_utc": "2024-05-23",
+      "benchmark_pnl": 1235.296607,
+      "strat1_pnl": 362.320051,
+      "strat2_pnl": 1458.37524928,
+      "cum_benchmark": 198898.83920100002,
+      "cum_strat1": 160780.73027650005,
+      "cum_strat2": 215185.50060938
+    },
+    {
+      "date_utc": "2024-05-24",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 198898.83920100002,
+      "cum_strat1": 160780.73027650005,
+      "cum_strat2": 215185.50060938
+    },
+    {
+      "date_utc": "2024-05-25",
+      "benchmark_pnl": 14.126038999999999,
+      "strat1_pnl": 14.126038999999999,
+      "strat2_pnl": 6.78049872,
+      "cum_benchmark": 198912.96524000002,
+      "cum_strat1": 160794.85631550004,
+      "cum_strat2": 215192.2811081
+    },
+    {
+      "date_utc": "2024-05-26",
+      "benchmark_pnl": 876.4585850000001,
+      "strat1_pnl": 103.000385,
+      "strat2_pnl": 1211.6874924999997,
+      "cum_benchmark": 199789.423825,
+      "cum_strat1": 160897.85670050004,
+      "cum_strat2": 216403.9686006
+    },
+    {
+      "date_utc": "2024-05-27",
+      "benchmark_pnl": 1031.581185,
+      "strat1_pnl": 1028.915485,
+      "strat2_pnl": 536.4222162,
+      "cum_benchmark": 200821.00501,
+      "cum_strat1": 161926.77218550004,
+      "cum_strat2": 216940.3908168
+    },
+    {
+      "date_utc": "2024-05-28",
+      "benchmark_pnl": 84.807008,
+      "strat1_pnl": 84.807008,
+      "strat2_pnl": 47.027284480000006,
+      "cum_benchmark": 200905.812018,
+      "cum_strat1": 162011.57919350005,
+      "cum_strat2": 216987.41810128
+    },
+    {
+      "date_utc": "2024-05-29",
+      "benchmark_pnl": 201.681118,
+      "strat1_pnl": 198.320748,
+      "strat2_pnl": 113.92765968,
+      "cum_benchmark": 201107.493136,
+      "cum_strat1": 162209.89994150004,
+      "cum_strat2": 217101.34576096
+    },
+    {
+      "date_utc": "2024-05-30",
+      "benchmark_pnl": 18.623306,
+      "strat1_pnl": 16.050525999999998,
+      "strat2_pnl": 10.05658524,
+      "cum_benchmark": 201126.116442,
+      "cum_strat1": 162225.95046750005,
+      "cum_strat2": 217111.4023462
+    },
+    {
+      "date_utc": "2024-05-31",
+      "benchmark_pnl": 18.990074,
+      "strat1_pnl": 18.990074,
+      "strat2_pnl": 10.254639960000002,
+      "cum_benchmark": 201145.106516,
+      "cum_strat1": 162244.94054150005,
+      "cum_strat2": 217121.65698616
+    },
+    {
+      "date_utc": "2024-06-01",
+      "benchmark_pnl": 105.442494,
+      "strat1_pnl": 105.442494,
+      "strat2_pnl": 59.04779664,
+      "cum_benchmark": 201250.54901,
+      "cum_strat1": 162350.38303550004,
+      "cum_strat2": 217180.7047828
+    },
+    {
+      "date_utc": "2024-06-02",
+      "benchmark_pnl": 263.886914,
+      "strat1_pnl": 263.886914,
+      "strat2_pnl": 142.49893356,
+      "cum_benchmark": 201514.435924,
+      "cum_strat1": 162614.26994950004,
+      "cum_strat2": 217323.20371636
+    },
+    {
+      "date_utc": "2024-06-03",
+      "benchmark_pnl": 477.896166,
+      "strat1_pnl": 477.896166,
+      "strat2_pnl": 258.06392964,
+      "cum_benchmark": 201992.33208999998,
+      "cum_strat1": 163092.16611550003,
+      "cum_strat2": 217581.267646
+    },
+    {
+      "date_utc": "2024-06-04",
+      "benchmark_pnl": 52.211438,
+      "strat1_pnl": 44.148134,
+      "strat2_pnl": 28.194176520000003,
+      "cum_benchmark": 202044.54352799998,
+      "cum_strat1": 163136.31424950002,
+      "cum_strat2": 217609.46182251998
+    },
+    {
+      "date_utc": "2024-06-05",
+      "benchmark_pnl": 56.055506,
+      "strat1_pnl": 35.897842,
+      "strat2_pnl": 28.027753,
+      "cum_benchmark": 202100.59903399998,
+      "cum_strat1": 163172.21209150003,
+      "cum_strat2": 217637.48957551998
+    },
+    {
+      "date_utc": "2024-06-06",
+      "benchmark_pnl": 274.173187,
+      "strat1_pnl": 195.103691,
+      "strat2_pnl": 121.43862628,
+      "cum_benchmark": 202374.772221,
+      "cum_strat1": 163367.31578250002,
+      "cum_strat2": 217758.92820179998
+    },
+    {
+      "date_utc": "2024-06-07",
+      "benchmark_pnl": 9031.606255,
+      "strat1_pnl": 1177.704126,
+      "strat2_pnl": 5817.14915734,
+      "cum_benchmark": 211406.37847599998,
+      "cum_strat1": 164545.01990850002,
+      "cum_strat2": 223576.07735913998
+    },
+    {
+      "date_utc": "2024-06-08",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 211406.37847599998,
+      "cum_strat1": 164545.01990850002,
+      "cum_strat2": 223576.07735913998
+    },
+    {
+      "date_utc": "2024-06-09",
+      "benchmark_pnl": 0.04285,
+      "strat1_pnl": 0.04285,
+      "strat2_pnl": 0.021425,
+      "cum_benchmark": 211406.42132599998,
+      "cum_strat1": 164545.06275850002,
+      "cum_strat2": 223576.09878414
+    },
+    {
+      "date_utc": "2024-06-10",
+      "benchmark_pnl": 31.223955,
+      "strat1_pnl": 31.223955,
+      "strat2_pnl": 17.4854148,
+      "cum_benchmark": 211437.64528099998,
+      "cum_strat1": 164576.2867135,
+      "cum_strat2": 223593.58419894
+    },
+    {
+      "date_utc": "2024-06-11",
+      "benchmark_pnl": 4320.631811,
+      "strat1_pnl": 4296.899265,
+      "strat2_pnl": 2295.766439,
+      "cum_benchmark": 215758.27709199997,
+      "cum_strat1": 168873.1859785,
+      "cum_strat2": 225889.35063794
+    },
+    {
+      "date_utc": "2024-06-12",
+      "benchmark_pnl": -20931.146553,
+      "strat1_pnl": -21878.886756,
+      "strat2_pnl": -10880.703322480002,
+      "cum_benchmark": 194827.13053899998,
+      "cum_strat1": 146994.2992225,
+      "cum_strat2": 215008.64731546
+    },
+    {
+      "date_utc": "2024-06-13",
+      "benchmark_pnl": 5677.3721749999995,
+      "strat1_pnl": 5677.3721749999995,
+      "strat2_pnl": 3406.423305,
+      "cum_benchmark": 200504.50271399997,
+      "cum_strat1": 152671.6713975,
+      "cum_strat2": 218415.07062046
+    },
+    {
+      "date_utc": "2024-06-14",
+      "benchmark_pnl": 10258.592609,
+      "strat1_pnl": 10258.592609,
+      "strat2_pnl": 5334.46815668,
+      "cum_benchmark": 210763.095323,
+      "cum_strat1": 162930.26400650002,
+      "cum_strat2": 223749.53877714
+    },
+    {
+      "date_utc": "2024-06-15",
+      "benchmark_pnl": 3369.958346,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 4987.53835208,
+      "cum_benchmark": 214133.053669,
+      "cum_strat1": 162930.26400650002,
+      "cum_strat2": 228737.07712922
+    },
+    {
+      "date_utc": "2024-06-16",
+      "benchmark_pnl": 1268.759036,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 1891.67377712,
+      "cum_benchmark": 215401.812705,
+      "cum_strat1": 162930.26400650002,
+      "cum_strat2": 230628.75090634002
+    },
+    {
+      "date_utc": "2024-06-17",
+      "benchmark_pnl": 9613.319699,
+      "strat1_pnl": 9330.743339,
+      "strat2_pnl": 5813.0895678199995,
+      "cum_benchmark": 225015.13240399997,
+      "cum_strat1": 172261.00734550002,
+      "cum_strat2": 236441.84047416
+    },
+    {
+      "date_utc": "2024-06-18",
+      "benchmark_pnl": 127.77326,
+      "strat1_pnl": 127.77326,
+      "strat2_pnl": 189.10442479999998,
+      "cum_benchmark": 225142.90566399996,
+      "cum_strat1": 172388.7806055,
+      "cum_strat2": 236630.94489896
+    },
+    {
+      "date_utc": "2024-06-19",
+      "benchmark_pnl": 4759.883684,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 6092.65111552,
+      "cum_benchmark": 229902.78934799996,
+      "cum_strat1": 172388.7806055,
+      "cum_strat2": 242723.59601448002
+    },
+    {
+      "date_utc": "2024-06-20",
+      "benchmark_pnl": 58252.01423,
+      "strat1_pnl": 57478.456026,
+      "strat2_pnl": 69592.9937944,
+      "cum_benchmark": 288154.80357799993,
+      "cum_strat1": 229867.2366315,
+      "cum_strat2": 312316.58980888
+    },
+    {
+      "date_utc": "2024-06-21",
+      "benchmark_pnl": 756.876565,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 953.6644719000001,
+      "cum_benchmark": 288911.6801429999,
+      "cum_strat1": 229867.2366315,
+      "cum_strat2": 313270.25428078
+    },
+    {
+      "date_utc": "2024-06-22",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 288911.6801429999,
+      "cum_strat1": 229867.2366315,
+      "cum_strat2": 313270.25428078
+    },
+    {
+      "date_utc": "2024-06-23",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 288911.6801429999,
+      "cum_strat1": 229867.2366315,
+      "cum_strat2": 313270.25428078
+    },
+    {
+      "date_utc": "2024-06-24",
+      "benchmark_pnl": 4869.353105,
+      "strat1_pnl": 2434.6765525,
+      "strat2_pnl": 4771.9660429,
+      "cum_benchmark": 293781.0332479999,
+      "cum_strat1": 232301.913184,
+      "cum_strat2": 318042.22032367997
+    },
+    {
+      "date_utc": "2024-06-25",
+      "benchmark_pnl": 4197.732182,
+      "strat1_pnl": 4197.732182,
+      "strat2_pnl": 2518.6393092,
+      "cum_benchmark": 297978.7654299999,
+      "cum_strat1": 236499.645366,
+      "cum_strat2": 320560.85963287996
+    },
+    {
+      "date_utc": "2024-06-26",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 297978.7654299999,
+      "cum_strat1": 236499.645366,
+      "cum_strat2": 320560.85963287996
+    },
+    {
+      "date_utc": "2024-06-27",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 297978.7654299999,
+      "cum_strat1": 236499.645366,
+      "cum_strat2": 320560.85963287996
+    },
+    {
+      "date_utc": "2024-06-28",
+      "benchmark_pnl": 1649.643372,
+      "strat1_pnl": 1649.643372,
+      "strat2_pnl": 1748.6219743200002,
+      "cum_benchmark": 299628.40880199993,
+      "cum_strat1": 238149.288738,
+      "cum_strat2": 322309.48160719994
+    },
+    {
+      "date_utc": "2024-06-29",
+      "benchmark_pnl": 4500.682773,
+      "strat1_pnl": 2346.888863,
+      "strat2_pnl": 6146.4799198,
+      "cum_benchmark": 304129.0915749999,
+      "cum_strat1": 240496.177601,
+      "cum_strat2": 328455.96152699995
+    },
+    {
+      "date_utc": "2024-06-30",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 304129.0915749999,
+      "cum_strat1": 240496.177601,
+      "cum_strat2": 328455.96152699995
+    },
+    {
+      "date_utc": "2024-07-01",
+      "benchmark_pnl": 7487.092424,
+      "strat1_pnl": 6272.556465000001,
+      "strat2_pnl": 7648.431595520001,
+      "cum_benchmark": 311616.1839989999,
+      "cum_strat1": 246768.734066,
+      "cum_strat2": 336104.39312251995
+    },
+    {
+      "date_utc": "2024-07-02",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 311616.1839989999,
+      "cum_strat1": 246768.734066,
+      "cum_strat2": 336104.39312251995
+    },
+    {
+      "date_utc": "2024-07-03",
+      "benchmark_pnl": 1118.387284,
+      "strat1_pnl": 1118.387284,
+      "strat2_pnl": 1118.387284,
+      "cum_benchmark": 312734.5712829999,
+      "cum_strat1": 247887.12135,
+      "cum_strat2": 337222.78040651995
+    },
+    {
+      "date_utc": "2024-07-04",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 312734.5712829999,
+      "cum_strat1": 247887.12135,
+      "cum_strat2": 337222.78040651995
+    },
+    {
+      "date_utc": "2024-07-05",
+      "benchmark_pnl": 68.442082,
+      "strat1_pnl": 34.221041,
+      "strat2_pnl": 39.69640756,
+      "cum_benchmark": 312803.0133649999,
+      "cum_strat1": 247921.342391,
+      "cum_strat2": 337262.47681408
+    },
+    {
+      "date_utc": "2024-07-06",
+      "benchmark_pnl": 101.859038,
+      "strat1_pnl": 50.929519,
+      "strat2_pnl": 52.966699760000004,
+      "cum_benchmark": 312904.8724029999,
+      "cum_strat1": 247972.27191,
+      "cum_strat2": 337315.44351384
+    },
+    {
+      "date_utc": "2024-07-08",
+      "benchmark_pnl": 231.505974,
+      "strat1_pnl": 115.752987,
+      "strat2_pnl": 129.64334544000002,
+      "cum_benchmark": 313136.3783769999,
+      "cum_strat1": 248088.02489700002,
+      "cum_strat2": 337445.08685927995
+    },
+    {
+      "date_utc": "2024-07-09",
+      "benchmark_pnl": 589.872069,
+      "strat1_pnl": 294.9360345,
+      "strat2_pnl": 318.53091726,
+      "cum_benchmark": 313726.2504459999,
+      "cum_strat1": 248382.9609315,
+      "cum_strat2": 337763.61777653993
+    },
+    {
+      "date_utc": "2024-07-10",
+      "benchmark_pnl": 11805.341276000001,
+      "strat1_pnl": 11700.484151,
+      "strat2_pnl": 6610.991114560001,
+      "cum_benchmark": 325531.5917219999,
+      "cum_strat1": 260083.44508250002,
+      "cum_strat2": 344374.6088910999
+    },
+    {
+      "date_utc": "2024-07-11",
+      "benchmark_pnl": 3289.126736,
+      "strat1_pnl": 2582.969409,
+      "strat2_pnl": 3094.0378162399998,
+      "cum_benchmark": 328820.71845799993,
+      "cum_strat1": 262666.4144915,
+      "cum_strat2": 347468.6467073399
+    },
+    {
+      "date_utc": "2024-07-12",
+      "benchmark_pnl": 234.778463,
+      "strat1_pnl": 117.3892315,
+      "strat2_pnl": 117.3892315,
+      "cum_benchmark": 329055.49692099995,
+      "cum_strat1": 262783.803723,
+      "cum_strat2": 347586.0359388399
+    },
+    {
+      "date_utc": "2024-07-13",
+      "benchmark_pnl": 2678.8393739999997,
+      "strat1_pnl": 2678.8393739999997,
+      "strat2_pnl": 1339.4196869999998,
+      "cum_benchmark": 331734.3362949999,
+      "cum_strat1": 265462.64309699996,
+      "cum_strat2": 348925.4556258399
+    },
+    {
+      "date_utc": "2024-07-14",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 331734.3362949999,
+      "cum_strat1": 265462.64309699996,
+      "cum_strat2": 348925.4556258399
+    },
+    {
+      "date_utc": "2024-07-15",
+      "benchmark_pnl": -0.9999999999999999,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": -0.9599999999999999,
+      "cum_benchmark": 331733.3362949999,
+      "cum_strat1": 265462.64309699996,
+      "cum_strat2": 348924.49562583986
+    },
+    {
+      "date_utc": "2024-07-16",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 331733.3362949999,
+      "cum_strat1": 265462.64309699996,
+      "cum_strat2": 348924.49562583986
+    },
+    {
+      "date_utc": "2024-07-17",
+      "benchmark_pnl": 1859.269477,
+      "strat1_pnl": 1859.269477,
+      "strat2_pnl": 1152.74707574,
+      "cum_benchmark": 333592.6057719999,
+      "cum_strat1": 267321.91257399996,
+      "cum_strat2": 350077.2427015799
+    },
+    {
+      "date_utc": "2024-07-18",
+      "benchmark_pnl": 3803.884311,
+      "strat1_pnl": 1233.9043470000001,
+      "strat2_pnl": 2967.0297625800004,
+      "cum_benchmark": 337396.4900829999,
+      "cum_strat1": 268555.81692099996,
+      "cum_strat2": 353044.2724641599
+    },
+    {
+      "date_utc": "2024-07-19",
+      "benchmark_pnl": 2155.891114,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 2587.0693367999997,
+      "cum_benchmark": 339552.3811969999,
+      "cum_strat1": 268555.81692099996,
+      "cum_strat2": 355631.3418009599
+    },
+    {
+      "date_utc": "2024-07-20",
+      "benchmark_pnl": 1771.2323,
+      "strat1_pnl": 1641.570999,
+      "strat2_pnl": 921.040796,
+      "cum_benchmark": 341323.6134969999,
+      "cum_strat1": 270197.38791999995,
+      "cum_strat2": 356552.3825969599
+    },
+    {
+      "date_utc": "2024-07-21",
+      "benchmark_pnl": -2489.512821,
+      "strat1_pnl": -2489.512821,
+      "strat2_pnl": -1294.54666692,
+      "cum_benchmark": 338834.1006759999,
+      "cum_strat1": 267707.87509899994,
+      "cum_strat2": 355257.8359300399
+    },
+    {
+      "date_utc": "2024-07-22",
+      "benchmark_pnl": 80130.195672,
+      "strat1_pnl": 77856.902662,
+      "strat2_pnl": 112049.8776784,
+      "cum_benchmark": 418964.2963479999,
+      "cum_strat1": 345564.7777609999,
+      "cum_strat2": 467307.7136084399
+    },
+    {
+      "date_utc": "2024-07-23",
+      "benchmark_pnl": 11333.95961,
+      "strat1_pnl": 11333.95961,
+      "strat2_pnl": 14499.55261316,
+      "cum_benchmark": 430298.2559579999,
+      "cum_strat1": 356898.73737099994,
+      "cum_strat2": 481807.2662215999
+    },
+    {
+      "date_utc": "2024-07-24",
+      "benchmark_pnl": 1542.299739,
+      "strat1_pnl": 1542.299739,
+      "strat2_pnl": 956.22583818,
+      "cum_benchmark": 431840.5556969999,
+      "cum_strat1": 358441.0371099999,
+      "cum_strat2": 482763.4920597799
+    },
+    {
+      "date_utc": "2024-07-25",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 431840.5556969999,
+      "cum_strat1": 358441.0371099999,
+      "cum_strat2": 482763.4920597799
+    },
+    {
+      "date_utc": "2024-07-26",
+      "benchmark_pnl": 9167.136769,
+      "strat1_pnl": 341.250124,
+      "strat2_pnl": 12221.60591656,
+      "cum_benchmark": 441007.69246599986,
+      "cum_strat1": 358782.28723399993,
+      "cum_strat2": 494985.09797633986
+    },
+    {
+      "date_utc": "2024-07-27",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 441007.69246599986,
+      "cum_strat1": 358782.28723399993,
+      "cum_strat2": 494985.09797633986
+    },
+    {
+      "date_utc": "2024-07-28",
+      "benchmark_pnl": 587.29903,
+      "strat1_pnl": 587.29903,
+      "strat2_pnl": 340.6334374,
+      "cum_benchmark": 441594.99149599986,
+      "cum_strat1": 359369.5862639999,
+      "cum_strat2": 495325.73141373985
+    },
+    {
+      "date_utc": "2024-07-29",
+      "benchmark_pnl": 330.804454,
+      "strat1_pnl": 201.074835,
+      "strat2_pnl": 296.55875032,
+      "cum_benchmark": 441925.7959499999,
+      "cum_strat1": 359570.6610989999,
+      "cum_strat2": 495622.29016405984
+    },
+    {
+      "date_utc": "2024-07-30",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 441925.7959499999,
+      "cum_strat1": 359570.6610989999,
+      "cum_strat2": 495622.29016405984
+    },
+    {
+      "date_utc": "2024-07-31",
+      "benchmark_pnl": 765.690884,
+      "strat1_pnl": 765.690884,
+      "strat2_pnl": 597.23888952,
+      "cum_benchmark": 442691.48683399986,
+      "cum_strat1": 360336.3519829999,
+      "cum_strat2": 496219.52905357984
+    },
+    {
+      "date_utc": "2024-08-01",
+      "benchmark_pnl": 721.200507,
+      "strat1_pnl": 545.406154,
+      "strat2_pnl": 736.0670637599999,
+      "cum_benchmark": 443412.68734099984,
+      "cum_strat1": 360881.7581369999,
+      "cum_strat2": 496955.59611733985
+    },
+    {
+      "date_utc": "2024-08-02",
+      "benchmark_pnl": 228.247701,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 260.20237914,
+      "cum_benchmark": 443640.93504199985,
+      "cum_strat1": 360881.7581369999,
+      "cum_strat2": 497215.79849647987
+    },
+    {
+      "date_utc": "2024-08-03",
+      "benchmark_pnl": 464.1897,
+      "strat1_pnl": 464.1897,
+      "strat2_pnl": 584.8790220000001,
+      "cum_benchmark": 444105.12474199984,
+      "cum_strat1": 361345.9478369999,
+      "cum_strat2": 497800.6775184799
+    },
+    {
+      "date_utc": "2024-08-04",
+      "benchmark_pnl": -122672.000883,
+      "strat1_pnl": -122672.000883,
+      "strat2_pnl": -83416.96060044001,
+      "cum_benchmark": 321433.1238589998,
+      "cum_strat1": 238673.9469539999,
+      "cum_strat2": 414383.71691803983
+    },
+    {
+      "date_utc": "2024-08-05",
+      "benchmark_pnl": -13013.665169,
+      "strat1_pnl": -13072.5399385,
+      "strat2_pnl": -6536.9844674000005,
+      "cum_benchmark": 308419.4586899998,
+      "cum_strat1": 225601.4070154999,
+      "cum_strat2": 407846.7324506398
+    },
+    {
+      "date_utc": "2024-08-06",
+      "benchmark_pnl": 425.150188,
+      "strat1_pnl": 212.575094,
+      "strat2_pnl": 144.55106392000002,
+      "cum_benchmark": 308844.6088779998,
+      "cum_strat1": 225813.9821094999,
+      "cum_strat2": 407991.28351455985
+    },
+    {
+      "date_utc": "2024-08-07",
+      "benchmark_pnl": -9.755102,
+      "strat1_pnl": -4.877551,
+      "strat2_pnl": -5.657959159999999,
+      "cum_benchmark": 308834.8537759998,
+      "cum_strat1": 225809.10455849988,
+      "cum_strat2": 407985.62555539986
+    },
+    {
+      "date_utc": "2024-08-08",
+      "benchmark_pnl": 6508.8620789999995,
+      "strat1_pnl": 6508.8620789999995,
+      "strat2_pnl": 2603.5448316,
+      "cum_benchmark": 315343.7158549998,
+      "cum_strat1": 232317.9666374999,
+      "cum_strat2": 410589.17038699985
+    },
+    {
+      "date_utc": "2024-08-09",
+      "benchmark_pnl": 11573.209197,
+      "strat1_pnl": 11284.748078,
+      "strat2_pnl": 11144.30552056,
+      "cum_benchmark": 326916.9250519998,
+      "cum_strat1": 243602.7147154999,
+      "cum_strat2": 421733.47590755986
+    },
+    {
+      "date_utc": "2024-08-10",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 326916.9250519998,
+      "cum_strat1": 243602.7147154999,
+      "cum_strat2": 421733.47590755986
+    },
+    {
+      "date_utc": "2024-08-11",
+      "benchmark_pnl": 1706.44712,
+      "strat1_pnl": 1706.44712,
+      "strat2_pnl": 1708.8437736,
+      "cum_benchmark": 328623.3721719998,
+      "cum_strat1": 245309.1618354999,
+      "cum_strat2": 423442.31968115986
+    },
+    {
+      "date_utc": "2024-08-12",
+      "benchmark_pnl": 212.08102,
+      "strat1_pnl": 106.04051,
+      "strat2_pnl": 318.12153,
+      "cum_benchmark": 328835.4531919998,
+      "cum_strat1": 245415.20234549989,
+      "cum_strat2": 423760.44121115986
+    },
+    {
+      "date_utc": "2024-08-13",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 328835.4531919998,
+      "cum_strat1": 245415.20234549989,
+      "cum_strat2": 423760.44121115986
+    },
+    {
+      "date_utc": "2024-08-14",
+      "benchmark_pnl": 2168.9015130000003,
+      "strat1_pnl": 2168.9015130000003,
+      "strat2_pnl": 1301.3409078000002,
+      "cum_benchmark": 331004.35470499983,
+      "cum_strat1": 247584.10385849988,
+      "cum_strat2": 425061.7821189599
+    },
+    {
+      "date_utc": "2024-08-15",
+      "benchmark_pnl": 825.230544,
+      "strat1_pnl": 825.230544,
+      "strat2_pnl": 478.63371551999995,
+      "cum_benchmark": 331829.5852489998,
+      "cum_strat1": 248409.33440249987,
+      "cum_strat2": 425540.41583447985
+    },
+    {
+      "date_utc": "2024-08-17",
+      "benchmark_pnl": -288.283113,
+      "strat1_pnl": -144.1415565,
+      "strat2_pnl": -144.1415565,
+      "cum_benchmark": 331541.30213599984,
+      "cum_strat1": 248265.19284599987,
+      "cum_strat2": 425396.27427797986
+    },
+    {
+      "date_utc": "2024-08-18",
+      "benchmark_pnl": 307.201888,
+      "strat1_pnl": 307.201888,
+      "strat2_pnl": 190.46517056,
+      "cum_benchmark": 331848.50402399985,
+      "cum_strat1": 248572.39473399988,
+      "cum_strat2": 425586.73944853985
+    },
+    {
+      "date_utc": "2024-08-19",
+      "benchmark_pnl": 339.69958299999996,
+      "strat1_pnl": 339.69958299999996,
+      "strat2_pnl": 190.23176648000003,
+      "cum_benchmark": 332188.2036069998,
+      "cum_strat1": 248912.0943169999,
+      "cum_strat2": 425776.9712150199
+    },
+    {
+      "date_utc": "2024-08-20",
+      "benchmark_pnl": 192.602844,
+      "strat1_pnl": 192.602844,
+      "strat2_pnl": 269.64398159999996,
+      "cum_benchmark": 332380.8064509998,
+      "cum_strat1": 249104.6971609999,
+      "cum_strat2": 426046.6151966199
+    },
+    {
+      "date_utc": "2024-08-21",
+      "benchmark_pnl": 656.200925,
+      "strat1_pnl": 405.3788245,
+      "strat2_pnl": 971.177369,
+      "cum_benchmark": 333037.0073759998,
+      "cum_strat1": 249510.0759854999,
+      "cum_strat2": 427017.79256561986
+    },
+    {
+      "date_utc": "2024-08-23",
+      "benchmark_pnl": 1005.30527,
+      "strat1_pnl": 1005.30527,
+      "strat2_pnl": 683.6075836000001,
+      "cum_benchmark": 334042.31264599983,
+      "cum_strat1": 250515.3812554999,
+      "cum_strat2": 427701.40014921984
+    },
+    {
+      "date_utc": "2024-08-24",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 334042.31264599983,
+      "cum_strat1": 250515.3812554999,
+      "cum_strat2": 427701.40014921984
+    },
+    {
+      "date_utc": "2024-08-26",
+      "benchmark_pnl": 231.236918,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 208.11322619999999,
+      "cum_benchmark": 334273.5495639998,
+      "cum_strat1": 250515.3812554999,
+      "cum_strat2": 427909.51337541983
+    },
+    {
+      "date_utc": "2024-08-27",
+      "benchmark_pnl": 1333.359645,
+      "strat1_pnl": 1333.359645,
+      "strat2_pnl": 1386.6940308,
+      "cum_benchmark": 335606.90920899983,
+      "cum_strat1": 251848.7409004999,
+      "cum_strat2": 429296.20740621985
+    },
+    {
+      "date_utc": "2024-08-29",
+      "benchmark_pnl": 256.464,
+      "strat1_pnl": 256.464,
+      "strat2_pnl": 364.17888,
+      "cum_benchmark": 335863.3732089998,
+      "cum_strat1": 252105.2049004999,
+      "cum_strat2": 429660.3862862199
+    },
+    {
+      "date_utc": "2024-08-30",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 335863.3732089998,
+      "cum_strat1": 252105.2049004999,
+      "cum_strat2": 429660.3862862199
+    },
+    {
+      "date_utc": "2024-08-31",
+      "benchmark_pnl": 10.882801,
+      "strat1_pnl": 7.3775755,
+      "strat2_pnl": 9.564798579999998,
+      "cum_benchmark": 335874.25600999984,
+      "cum_strat1": 252112.5824759999,
+      "cum_strat2": 429669.9510847999
+    },
+    {
+      "date_utc": "2024-09-01",
+      "benchmark_pnl": 137.43309299999999,
+      "strat1_pnl": 128.90644300000002,
+      "strat2_pnl": 201.70753956,
+      "cum_benchmark": 336011.68910299987,
+      "cum_strat1": 252241.4889189999,
+      "cum_strat2": 429871.6586243599
+    },
+    {
+      "date_utc": "2024-09-04",
+      "benchmark_pnl": 1065.785132,
+      "strat1_pnl": 1065.785132,
+      "strat2_pnl": 3618.4886896,
+      "cum_benchmark": 337077.47423499986,
+      "cum_strat1": 253307.2740509999,
+      "cum_strat2": 433490.1473139599
+    },
+    {
+      "date_utc": "2024-09-05",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 337077.47423499986,
+      "cum_strat1": 253307.2740509999,
+      "cum_strat2": 433490.1473139599
+    },
+    {
+      "date_utc": "2024-09-06",
+      "benchmark_pnl": -1104.856765,
+      "strat1_pnl": -552.4283825,
+      "strat2_pnl": -486.1369766,
+      "cum_benchmark": 335972.6174699999,
+      "cum_strat1": 252754.8456684999,
+      "cum_strat2": 433004.0103373599
+    },
+    {
+      "date_utc": "2024-09-08",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 335972.6174699999,
+      "cum_strat1": 252754.8456684999,
+      "cum_strat2": 433004.0103373599
+    },
+    {
+      "date_utc": "2024-09-09",
+      "benchmark_pnl": -219.729659,
+      "strat1_pnl": -219.729659,
+      "strat2_pnl": -114.25942268,
+      "cum_benchmark": 335752.8878109999,
+      "cum_strat1": 252535.1160094999,
+      "cum_strat2": 432889.7509146799
+    },
+    {
+      "date_utc": "2024-09-10",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 335752.8878109999,
+      "cum_strat1": 252535.1160094999,
+      "cum_strat2": 432889.7509146799
+    },
+    {
+      "date_utc": "2024-09-11",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 335752.8878109999,
+      "cum_strat1": 252535.1160094999,
+      "cum_strat2": 432889.7509146799
+    },
+    {
+      "date_utc": "2024-09-13",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 335752.8878109999,
+      "cum_strat1": 252535.1160094999,
+      "cum_strat2": 432889.7509146799
+    },
+    {
+      "date_utc": "2024-09-14",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 335752.8878109999,
+      "cum_strat1": 252535.1160094999,
+      "cum_strat2": 432889.7509146799
+    },
+    {
+      "date_utc": "2024-09-17",
+      "benchmark_pnl": -878.684794,
+      "strat1_pnl": -439.342397,
+      "strat2_pnl": -579.93196404,
+      "cum_benchmark": 334874.2030169999,
+      "cum_strat1": 252095.7736124999,
+      "cum_strat2": 432309.8189506399
+    },
+    {
+      "date_utc": "2024-09-18",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 334874.2030169999,
+      "cum_strat1": 252095.7736124999,
+      "cum_strat2": 432309.8189506399
+    },
+    {
+      "date_utc": "2024-09-20",
+      "benchmark_pnl": 45750.60361,
+      "strat1_pnl": 27667.818945,
+      "strat2_pnl": 49410.6518988,
+      "cum_benchmark": 380624.80662699987,
+      "cum_strat1": 279763.5925574999,
+      "cum_strat2": 481720.4708494399
+    },
+    {
+      "date_utc": "2024-09-22",
+      "benchmark_pnl": 334.760796,
+      "strat1_pnl": 334.760796,
+      "strat2_pnl": 348.15122784000005,
+      "cum_benchmark": 380959.5674229999,
+      "cum_strat1": 280098.3533534999,
+      "cum_strat2": 482068.6220772799
+    },
+    {
+      "date_utc": "2024-09-23",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 380959.5674229999,
+      "cum_strat1": 280098.3533534999,
+      "cum_strat2": 482068.6220772799
+    },
+    {
+      "date_utc": "2024-09-24",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 380959.5674229999,
+      "cum_strat1": 280098.3533534999,
+      "cum_strat2": 482068.6220772799
+    },
+    {
+      "date_utc": "2024-09-25",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 380959.5674229999,
+      "cum_strat1": 280098.3533534999,
+      "cum_strat2": 482068.6220772799
+    },
+    {
+      "date_utc": "2024-09-26",
+      "benchmark_pnl": 439.812513,
+      "strat1_pnl": 439.812513,
+      "strat2_pnl": 439.812513,
+      "cum_benchmark": 381399.37993599987,
+      "cum_strat1": 280538.1658664999,
+      "cum_strat2": 482508.4345902799
+    },
+    {
+      "date_utc": "2024-09-27",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 381399.37993599987,
+      "cum_strat1": 280538.1658664999,
+      "cum_strat2": 482508.4345902799
+    },
+    {
+      "date_utc": "2024-09-30",
+      "benchmark_pnl": 2710.626288,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 2114.28850464,
+      "cum_benchmark": 384110.0062239999,
+      "cum_strat1": 280538.1658664999,
+      "cum_strat2": 484622.7230949199
+    },
+    {
+      "date_utc": "2024-10-01",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 384110.0062239999,
+      "cum_strat1": 280538.1658664999,
+      "cum_strat2": 484622.7230949199
+    },
+    {
+      "date_utc": "2024-10-02",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 384110.0062239999,
+      "cum_strat1": 280538.1658664999,
+      "cum_strat2": 484622.7230949199
+    },
+    {
+      "date_utc": "2024-10-03",
+      "benchmark_pnl": 100.375782,
+      "strat1_pnl": 50.187891,
+      "strat2_pnl": 74.27807868,
+      "cum_benchmark": 384210.3820059999,
+      "cum_strat1": 280588.3537574999,
+      "cum_strat2": 484697.00117359986
+    },
+    {
+      "date_utc": "2024-10-04",
+      "benchmark_pnl": 5719.08107,
+      "strat1_pnl": 5719.08107,
+      "strat2_pnl": 4689.6464774,
+      "cum_benchmark": 389929.4630759999,
+      "cum_strat1": 286307.4348274999,
+      "cum_strat2": 489386.64765099983
+    },
+    {
+      "date_utc": "2024-10-05",
+      "benchmark_pnl": 178.567901,
+      "strat1_pnl": 178.567901,
+      "strat2_pnl": 176.57575881999998,
+      "cum_benchmark": 390108.0309769999,
+      "cum_strat1": 286486.0027284999,
+      "cum_strat2": 489563.2234098198
+    },
+    {
+      "date_utc": "2024-10-06",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 390108.0309769999,
+      "cum_strat1": 286486.0027284999,
+      "cum_strat2": 489563.2234098198
+    },
+    {
+      "date_utc": "2024-10-07",
+      "benchmark_pnl": 5396.546638,
+      "strat1_pnl": 5396.546638,
+      "strat2_pnl": 5396.546638,
+      "cum_benchmark": 395504.5776149999,
+      "cum_strat1": 291882.5493664999,
+      "cum_strat2": 494959.7700478198
+    },
+    {
+      "date_utc": "2024-10-08",
+      "benchmark_pnl": 396.06272,
+      "strat1_pnl": 396.06272,
+      "strat2_pnl": 388.1414656,
+      "cum_benchmark": 395900.6403349999,
+      "cum_strat1": 292278.61208649987,
+      "cum_strat2": 495347.9115134198
+    },
+    {
+      "date_utc": "2024-10-09",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 395900.6403349999,
+      "cum_strat1": 292278.61208649987,
+      "cum_strat2": 495347.9115134198
+    },
+    {
+      "date_utc": "2024-10-10",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 395900.6403349999,
+      "cum_strat1": 292278.61208649987,
+      "cum_strat2": 495347.9115134198
+    },
+    {
+      "date_utc": "2024-10-11",
+      "benchmark_pnl": 9292.785427,
+      "strat1_pnl": 9292.785427,
+      "strat2_pnl": 6240.75239728,
+      "cum_benchmark": 405193.4257619999,
+      "cum_strat1": 301571.3975134999,
+      "cum_strat2": 501588.66391069983
+    },
+    {
+      "date_utc": "2024-10-12",
+      "benchmark_pnl": 134.09676,
+      "strat1_pnl": 134.09676,
+      "strat2_pnl": 131.4148248,
+      "cum_benchmark": 405327.5225219999,
+      "cum_strat1": 301705.4942734999,
+      "cum_strat2": 501720.0787354998
+    },
+    {
+      "date_utc": "2024-10-13",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 405327.5225219999,
+      "cum_strat1": 301705.4942734999,
+      "cum_strat2": 501720.0787354998
+    },
+    {
+      "date_utc": "2024-10-14",
+      "benchmark_pnl": 1913.61958,
+      "strat1_pnl": 1913.61958,
+      "strat2_pnl": 1837.0747967999998,
+      "cum_benchmark": 407241.1421019999,
+      "cum_strat1": 303619.1138534999,
+      "cum_strat2": 503557.1535322998
+    },
+    {
+      "date_utc": "2024-10-15",
+      "benchmark_pnl": 1230.496376,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 1599.6452888,
+      "cum_benchmark": 408471.6384779999,
+      "cum_strat1": 303619.1138534999,
+      "cum_strat2": 505156.7988210998
+    },
+    {
+      "date_utc": "2024-10-16",
+      "benchmark_pnl": 195.325536,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 285.17528255999997,
+      "cum_benchmark": 408666.9640139999,
+      "cum_strat1": 303619.1138534999,
+      "cum_strat2": 505441.9741036598
+    },
+    {
+      "date_utc": "2024-10-17",
+      "benchmark_pnl": 269.525061,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 382.72558661999994,
+      "cum_benchmark": 408936.48907499993,
+      "cum_strat1": 303619.1138534999,
+      "cum_strat2": 505824.6996902798
+    },
+    {
+      "date_utc": "2024-10-18",
+      "benchmark_pnl": 63.69408,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 92.9933568,
+      "cum_benchmark": 409000.1831549999,
+      "cum_strat1": 303619.1138534999,
+      "cum_strat2": 505917.6930470798
+    },
+    {
+      "date_utc": "2024-10-19",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 409000.1831549999,
+      "cum_strat1": 303619.1138534999,
+      "cum_strat2": 505917.6930470798
+    },
+    {
+      "date_utc": "2024-10-20",
+      "benchmark_pnl": 1826.930782,
+      "strat1_pnl": 1597.870256,
+      "strat2_pnl": 1197.2783062,
+      "cum_benchmark": 410827.11393699993,
+      "cum_strat1": 305216.9841094999,
+      "cum_strat2": 507114.9713532798
+    },
+    {
+      "date_utc": "2024-10-21",
+      "benchmark_pnl": 1027.140579,
+      "strat1_pnl": 1027.140579,
+      "strat2_pnl": 575.19872424,
+      "cum_benchmark": 411854.2545159999,
+      "cum_strat1": 306244.1246884999,
+      "cum_strat2": 507690.1700775198
+    },
+    {
+      "date_utc": "2024-10-22",
+      "benchmark_pnl": 0.0,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 0.0,
+      "cum_benchmark": 411854.2545159999,
+      "cum_strat1": 306244.1246884999,
+      "cum_strat2": 507690.1700775198
+    },
+    {
+      "date_utc": "2024-10-23",
+      "benchmark_pnl": -46.489941,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": -66.01571622,
+      "cum_benchmark": 411807.7645749999,
+      "cum_strat1": 306244.1246884999,
+      "cum_strat2": 507624.15436129976
+    },
+    {
+      "date_utc": "2024-10-24",
+      "benchmark_pnl": 4060.784935,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 5603.8832102999995,
+      "cum_benchmark": 415868.5495099999,
+      "cum_strat1": 306244.1246884999,
+      "cum_strat2": 513228.03757159977
+    },
+    {
+      "date_utc": "2024-10-25",
+      "benchmark_pnl": 51647.071266,
+      "strat1_pnl": 51163.99413,
+      "strat2_pnl": 29347.467788640002,
+      "cum_benchmark": 467515.6207759999,
+      "cum_strat1": 357408.1188184999,
+      "cum_strat2": 542575.5053602398
+    },
+    {
+      "date_utc": "2024-10-27",
+      "benchmark_pnl": 666.6623079999999,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 986.66021584,
+      "cum_benchmark": 468182.28308399994,
+      "cum_strat1": 357408.1188184999,
+      "cum_strat2": 543562.1655760797
+    },
+    {
+      "date_utc": "2024-10-28",
+      "benchmark_pnl": 167.28016200000002,
+      "strat1_pnl": 166.023862,
+      "strat2_pnl": 240.88343328000002,
+      "cum_benchmark": 468349.5632459999,
+      "cum_strat1": 357574.1426804999,
+      "cum_strat2": 543803.0490093598
+    },
+    {
+      "date_utc": "2024-10-29",
+      "benchmark_pnl": 810.320899,
+      "strat1_pnl": 810.320899,
+      "strat2_pnl": 453.7797034400001,
+      "cum_benchmark": 469159.8841449999,
+      "cum_strat1": 358384.46357949986,
+      "cum_strat2": 544256.8287127998
+    },
+    {
+      "date_utc": "2024-10-30",
+      "benchmark_pnl": -2.5534149999999998,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": -3.9322591,
+      "cum_benchmark": 469157.3307299999,
+      "cum_strat1": 358384.46357949986,
+      "cum_strat2": 544252.8964536998
+    },
+    {
+      "date_utc": "2024-10-31",
+      "benchmark_pnl": 1216.597226,
+      "strat1_pnl": 245.915232,
+      "strat2_pnl": 559.6347239600001,
+      "cum_benchmark": 470373.9279559999,
+      "cum_strat1": 358630.37881149986,
+      "cum_strat2": 544812.5311776598
+    },
+    {
+      "date_utc": "2024-11-01",
+      "benchmark_pnl": 1040.475736,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 1560.713604,
+      "cum_benchmark": 471414.4036919999,
+      "cum_strat1": 358630.37881149986,
+      "cum_strat2": 546373.2447816598
+    },
+    {
+      "date_utc": "2024-11-03",
+      "benchmark_pnl": 1888.495714,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 2794.97365672,
+      "cum_benchmark": 473302.8994059999,
+      "cum_strat1": 358630.37881149986,
+      "cum_strat2": 549168.2184383798
+    },
+    {
+      "date_utc": "2024-11-04",
+      "benchmark_pnl": 1589.390688,
+      "strat1_pnl": 540.05911,
+      "strat2_pnl": 2225.1469632,
+      "cum_benchmark": 474892.29009399994,
+      "cum_strat1": 359170.43792149983,
+      "cum_strat2": 551393.3654015798
+    },
+    {
+      "date_utc": "2024-11-05",
+      "benchmark_pnl": -3.41119,
+      "strat1_pnl": -3.41119,
+      "strat2_pnl": -4.775665999999999,
+      "cum_benchmark": 474888.8789039999,
+      "cum_strat1": 359167.0267314998,
+      "cum_strat2": 551388.5897355798
+    },
+    {
+      "date_utc": "2024-11-06",
+      "benchmark_pnl": 6182.17652,
+      "strat1_pnl": 3360.9281,
+      "strat2_pnl": 8655.047128,
+      "cum_benchmark": 481071.0554239999,
+      "cum_strat1": 362527.95483149984,
+      "cum_strat2": 560043.6368635797
+    },
+    {
+      "date_utc": "2024-11-07",
+      "benchmark_pnl": 1132.425036,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 1743.93455544,
+      "cum_benchmark": 482203.4804599999,
+      "cum_strat1": 362527.95483149984,
+      "cum_strat2": 561787.5714190197
+    },
+    {
+      "date_utc": "2024-11-08",
+      "benchmark_pnl": -64.41354100000007,
+      "strat1_pnl": -710.786946,
+      "strat2_pnl": -96.62031150000001,
+      "cum_benchmark": 482139.0669189999,
+      "cum_strat1": 361817.16788549983,
+      "cum_strat2": 561690.9511075197
+    },
+    {
+      "date_utc": "2024-11-09",
+      "benchmark_pnl": 651.27489,
+      "strat1_pnl": 102.90894,
+      "strat2_pnl": 874.003395,
+      "cum_benchmark": 482790.3418089999,
+      "cum_strat1": 361920.0768254998,
+      "cum_strat2": 562564.9545025197
+    },
+    {
+      "date_utc": "2024-11-10",
+      "benchmark_pnl": 6754.744631,
+      "strat1_pnl": 2371.117007,
+      "strat2_pnl": 5069.57513268,
+      "cum_benchmark": 489545.08643999987,
+      "cum_strat1": 364291.19383249985,
+      "cum_strat2": 567634.5296351997
+    },
+    {
+      "date_utc": "2024-11-11",
+      "benchmark_pnl": 1382.888623,
+      "strat1_pnl": 133.304227,
+      "strat2_pnl": 1646.850568,
+      "cum_benchmark": 490927.9750629999,
+      "cum_strat1": 364424.49805949983,
+      "cum_strat2": 569281.3802031997
+    },
+    {
+      "date_utc": "2024-11-12",
+      "benchmark_pnl": 10230.053417,
+      "strat1_pnl": 0.0,
+      "strat2_pnl": 14638.5498872,
+      "cum_benchmark": 501158.02847999986,
+      "cum_strat1": 364424.49805949983,
+      "cum_strat2": 583919.9300903997
+    },
+    {
+      "date_utc": "2024-11-13",
+      "benchmark_pnl": 1500.739245,
+      "strat1_pnl": 134.514347,
+      "strat2_pnl": 2455.96167728,
+      "cum_benchmark": 502658.76772499987,
+      "cum_strat1": 364559.0124064998,
+      "cum_strat2": 586375.8917676797
+    },
+    {
+      "date_utc": "2024-11-14",
+      "benchmark_pnl": 3878.112375,
+      "strat1_pnl": 2214.004397,
+      "strat2_pnl": 6825.47778,
+      "cum_benchmark": 506536.8800999999,
+      "cum_strat1": 366773.01680349984,
+      "cum_strat2": 593201.3695476797
+    },
+    {
+      "date_utc": "2024-11-15",
+      "benchmark_pnl": 5277.860412,
+      "strat1_pnl": 3621.732254,
+      "strat2_pnl": 7151.930311200001,
+      "cum_benchmark": 511814.7405119999,
+      "cum_strat1": 370394.7490574998,
+      "cum_strat2": 600353.2998588796
+    },
+    {
+      "date_utc": "2024-11-16",
+      "benchmark_pnl": 1338.414594,
+      "strat1_pnl": 940.422945,
+      "strat2_pnl": 673.97117064,
+      "cum_benchmark": 513153.15510599985,
+      "cum_strat1": 371335.1720024998,
+      "cum_strat2": 601027.2710295196
+    },
+    {
+      "date_utc": "2024-11-17",
+      "benchmark_pnl": 841.884346,
+      "strat1_pnl": 310.95744099999996,
+      "strat2_pnl": 987.0957268,
+      "cum_benchmark": 513995.0394519998,
+      "cum_strat1": 371646.1294434998,
+      "cum_strat2": 602014.3667563197
+    },
+    {
+      "date_utc": "2024-11-18",
+      "benchmark_pnl": 4778.980365,
+      "strat1_pnl": 806.045325,
+      "strat2_pnl": 6968.98492878,
+      "cum_benchmark": 518774.01981699985,
+      "cum_strat1": 372452.1747684998,
+      "cum_strat2": 608983.3516850997
+    },
+    {
+      "date_utc": "2024-11-19",
+      "benchmark_pnl": 2036.6123329999998,
+      "strat1_pnl": 374.40806399999997,
+      "strat2_pnl": 696.6492506,
+      "cum_benchmark": 520810.63214999984,
+      "cum_strat1": 372826.5828324998,
+      "cum_strat2": 609680.0009356997
+    },
+    {
+      "date_utc": "2024-11-20",
+      "benchmark_pnl": 5072.131648,
+      "strat1_pnl": 2864.742475,
+      "strat2_pnl": 5937.62527876,
+      "cum_benchmark": 525882.7637979998,
+      "cum_strat1": 375691.3253074998,
+      "cum_strat2": 615617.6262144597
+    },
+    {
+      "date_utc": "2024-11-21",
+      "benchmark_pnl": 1092.618889,
+      "strat1_pnl": 116.718681,
+      "strat2_pnl": 1034.53040068,
+      "cum_benchmark": 526975.3826869999,
+      "cum_strat1": 375808.0439884998,
+      "cum_strat2": 616652.1566151397
+    },
+    {
+      "date_utc": "2024-11-22",
+      "benchmark_pnl": -17953.916488,
+      "strat1_pnl": 1089.496249,
+      "strat2_pnl": 1729.3565545599995,
+      "cum_benchmark": 509021.46619899984,
+      "cum_strat1": 376897.5402374998,
+      "cum_strat2": 618381.5131696997
+    },
+    {
+      "date_utc": "2024-11-23",
+      "benchmark_pnl": 3186.897664,
+      "strat1_pnl": 1686.170343,
+      "strat2_pnl": 3547.50541194,
+      "cum_benchmark": 512208.36386299983,
+      "cum_strat1": 378583.7105804998,
+      "cum_strat2": 621929.0185816397
+    },
+    {
+      "date_utc": "2024-11-24",
+      "benchmark_pnl": 5755.058937,
+      "strat1_pnl": 302.448896,
+      "strat2_pnl": 8654.7836112,
+      "cum_benchmark": 517963.4227999998,
+      "cum_strat1": 378886.1594764998,
+      "cum_strat2": 630583.8021928398
+    },
+    {
+      "date_utc": "2024-11-25",
+      "benchmark_pnl": 211.993347,
+      "strat1_pnl": -53.70848899999999,
+      "strat2_pnl": 233.59182444,
+      "cum_benchmark": 518175.4161469998,
+      "cum_strat1": 378832.4509874998,
+      "cum_strat2": 630817.3940172798
+    },
+    {
+      "date_utc": "2024-11-26",
+      "benchmark_pnl": 1075.238145,
+      "strat1_pnl": -7.553866000000003,
+      "strat2_pnl": -315.49910858000004,
+      "cum_benchmark": 519250.6542919998,
+      "cum_strat1": 378824.8971214998,
+      "cum_strat2": 630501.8949086998
+    },
+    {
+      "date_utc": "2024-11-27",
+      "benchmark_pnl": -133555.953943,
+      "strat1_pnl": 74.553247,
+      "strat2_pnl": -69289.6945235,
+      "cum_benchmark": 385694.7003489998,
+      "cum_strat1": 378899.4503684998,
+      "cum_strat2": 561212.2003851997
+    },
+    {
+      "date_utc": "2024-11-28",
+      "benchmark_pnl": 4600.011966,
+      "strat1_pnl": 3891.874473,
+      "strat2_pnl": 7019.5169882400005,
+      "cum_benchmark": 390294.71231499984,
+      "cum_strat1": 382791.3248414998,
+      "cum_strat2": 568231.7173734397
+    },
+    {
+      "date_utc": "2024-11-29",
+      "benchmark_pnl": 203688.398411,
+      "strat1_pnl": 202678.544881,
+      "strat2_pnl": 316558.07565972,
+      "cum_benchmark": 593983.1107259998,
+      "cum_strat1": 585469.8697224997,
+      "cum_strat2": 884789.7930331597
+    },
+    {
+      "date_utc": "2024-11-30",
+      "benchmark_pnl": 11088.123728,
+      "strat1_pnl": 11047.003871,
+      "strat2_pnl": 18567.51924064,
+      "cum_benchmark": 605071.2344539998,
+      "cum_strat1": 596516.8735934998,
+      "cum_strat2": 903357.3122737997
+    },
+    {
+      "date_utc": "2024-12-01",
+      "benchmark_pnl": 40848.894472,
+      "strat1_pnl": 39750.719768,
+      "strat2_pnl": 64612.56214080001,
+      "cum_benchmark": 645920.1289259997,
+      "cum_strat1": 636267.5933614997,
+      "cum_strat2": 967969.8744145997
+    },
+    {
+      "date_utc": "2024-12-02",
+      "benchmark_pnl": 17528.883845,
+      "strat1_pnl": 16437.656342000002,
+      "strat2_pnl": 27570.506834,
+      "cum_benchmark": 663449.0127709997,
+      "cum_strat1": 652705.2497034997,
+      "cum_strat2": 995540.3812485997
+    },
+    {
+      "date_utc": "2024-12-03",
+      "benchmark_pnl": 202216.988903,
+      "strat1_pnl": 200784.163993,
+      "strat2_pnl": 307223.30249856,
+      "cum_benchmark": 865666.0016739997,
+      "cum_strat1": 853489.4136964998,
+      "cum_strat2": 1302763.6837471598
+    },
+    {
+      "date_utc": "2024-12-04",
+      "benchmark_pnl": 116269.882736,
+      "strat1_pnl": 114554.02986499999,
+      "strat2_pnl": 179751.58118848002,
+      "cum_benchmark": 981935.8844099997,
+      "cum_strat1": 968043.4435614997,
+      "cum_strat2": 1482515.2649356397
+    },
+    {
+      "date_utc": "2024-12-05",
+      "benchmark_pnl": 76170.654001,
+      "strat1_pnl": 69392.953025,
+      "strat2_pnl": 119704.35884408,
+      "cum_benchmark": 1058106.5384109998,
+      "cum_strat1": 1037436.3965864996,
+      "cum_strat2": 1602219.6237797197
+    },
+    {
+      "date_utc": "2024-12-06",
+      "benchmark_pnl": -67386.52263100001,
+      "strat1_pnl": 105628.03318099999,
+      "strat2_pnl": 54817.25366799998,
+      "cum_benchmark": 990720.0157799998,
+      "cum_strat1": 1143064.4297674997,
+      "cum_strat2": 1657036.8774477197
+    },
+    {
+      "date_utc": "2024-12-07",
+      "benchmark_pnl": 53841.852312,
+      "strat1_pnl": 53811.950316999995,
+      "strat2_pnl": 79829.74446799999,
+      "cum_benchmark": 1044561.8680919998,
+      "cum_strat1": 1196876.3800844997,
+      "cum_strat2": 1736866.6219157197
+    },
+    {
+      "date_utc": "2024-12-08",
+      "benchmark_pnl": 15959.830292999999,
+      "strat1_pnl": 15779.184439,
+      "strat2_pnl": 24721.219754420003,
+      "cum_benchmark": 1060521.6983849998,
+      "cum_strat1": 1212655.5645234997,
+      "cum_strat2": 1761587.8416701397
+    },
+    {
+      "date_utc": "2024-12-09",
+      "benchmark_pnl": 15448.402293,
+      "strat1_pnl": 9586.780071,
+      "strat2_pnl": 17772.93154284,
+      "cum_benchmark": 1075970.1006779997,
+      "cum_strat1": 1222242.3445944998,
+      "cum_strat2": 1779360.7732129798
+    },
+    {
+      "date_utc": "2024-12-10",
+      "benchmark_pnl": 32444.812223,
+      "strat1_pnl": 30492.766419,
+      "strat2_pnl": 46921.68994628,
+      "cum_benchmark": 1108414.9129009997,
+      "cum_strat1": 1252735.1110134998,
+      "cum_strat2": 1826282.4631592599
+    },
+    {
+      "date_utc": "2024-12-11",
+      "benchmark_pnl": 392988.711332,
+      "strat1_pnl": 388382.867602,
+      "strat2_pnl": 580817.81183312,
+      "cum_benchmark": 1501403.6242329995,
+      "cum_strat1": 1641117.9786154998,
+      "cum_strat2": 2407100.27499238
+    },
+    {
+      "date_utc": "2024-12-12",
+      "benchmark_pnl": 539414.920744,
+      "strat1_pnl": 533862.734153,
+      "strat2_pnl": 877548.1151056,
+      "cum_benchmark": 2040818.5449769995,
+      "cum_strat1": 2174980.7127684997,
+      "cum_strat2": 3284648.39009798
+    },
+    {
+      "date_utc": "2024-12-13",
+      "benchmark_pnl": 30924.330292,
+      "strat1_pnl": 28877.371885,
+      "strat2_pnl": 45977.52225568,
+      "cum_benchmark": 2071742.8752689995,
+      "cum_strat1": 2203858.0846534995,
+      "cum_strat2": 3330625.91235366
+    },
+    {
+      "date_utc": "2024-12-14",
+      "benchmark_pnl": 156258.945406,
+      "strat1_pnl": 155461.139782,
+      "strat2_pnl": 258796.85679532,
+      "cum_benchmark": 2228001.8206749996,
+      "cum_strat1": 2359319.2244354994,
+      "cum_strat2": 3589422.76914898
+    },
+    {
+      "date_utc": "2024-12-15",
+      "benchmark_pnl": 104013.667502,
+      "strat1_pnl": 103977.709448,
+      "strat2_pnl": 166345.242716,
+      "cum_benchmark": 2332015.4881769996,
+      "cum_strat1": 2463296.9338834994,
+      "cum_strat2": 3755768.0118649798
+    },
+    {
+      "date_utc": "2024-12-16",
+      "benchmark_pnl": 227098.343065,
+      "strat1_pnl": 227021.991367,
+      "strat2_pnl": 376841.84727574,
+      "cum_benchmark": 2559113.8312419998,
+      "cum_strat1": 2690318.9252504995,
+      "cum_strat2": 4132609.8591407198
+    },
+    {
+      "date_utc": "2024-12-17",
+      "benchmark_pnl": 147841.332797,
+      "strat1_pnl": 153426.90375,
+      "strat2_pnl": 259713.47853602,
+      "cum_benchmark": 2706955.164039,
+      "cum_strat1": 2843745.8290004996,
+      "cum_strat2": 4392323.337676739
+    },
+    {
+      "date_utc": "2024-12-18",
+      "benchmark_pnl": 30002.107614,
+      "strat1_pnl": 26625.064335,
+      "strat2_pnl": 40209.783185960005,
+      "cum_benchmark": 2736957.271653,
+      "cum_strat1": 2870370.8933354993,
+      "cum_strat2": 4432533.120862699
+    },
+    {
+      "date_utc": "2024-12-19",
+      "benchmark_pnl": 56212.564652,
+      "strat1_pnl": 45755.901282,
+      "strat2_pnl": 71695.094146,
+      "cum_benchmark": 2793169.836305,
+      "cum_strat1": 2916126.794617499,
+      "cum_strat2": 4504228.215008699
+    },
+    {
+      "date_utc": "2024-12-20",
+      "benchmark_pnl": 254592.697517,
+      "strat1_pnl": 253257.26962500002,
+      "strat2_pnl": 374969.31050756,
+      "cum_benchmark": 3047762.533822,
+      "cum_strat1": 3169384.0642424994,
+      "cum_strat2": 4879197.5255162595
+    },
+    {
+      "date_utc": "2024-12-21",
+      "benchmark_pnl": 149694.710366,
+      "strat1_pnl": 141530.074592,
+      "strat2_pnl": 211827.77497924,
+      "cum_benchmark": 3197457.244188,
+      "cum_strat1": 3310914.1388344993,
+      "cum_strat2": 5091025.3004955
+    },
+    {
+      "date_utc": "2024-12-22",
+      "benchmark_pnl": 346008.071862,
+      "strat1_pnl": 18449.645066,
+      "strat2_pnl": 192777.30347440002,
+      "cum_benchmark": 3543465.31605,
+      "cum_strat1": 3329363.7839004993,
+      "cum_strat2": 5283802.6039699
+    },
+    {
+      "date_utc": "2024-12-23",
+      "benchmark_pnl": -18140.910822,
+      "strat1_pnl": -17402.146006000003,
+      "strat2_pnl": -49214.39663319999,
+      "cum_benchmark": 3525324.405228,
+      "cum_strat1": 3311961.637894499,
+      "cum_strat2": 5234588.2073367
+    },
+    {
+      "date_utc": "2024-12-24",
+      "benchmark_pnl": 2220.635456,
+      "strat1_pnl": 5695.75397,
+      "strat2_pnl": 8345.89856344,
+      "cum_benchmark": 3527545.040684,
+      "cum_strat1": 3317657.391864499,
+      "cum_strat2": 5242934.10590014
+    },
+    {
+      "date_utc": "2024-12-25",
+      "benchmark_pnl": 9026.258193,
+      "strat1_pnl": 9009.016988000001,
+      "strat2_pnl": 12986.24529406,
+      "cum_benchmark": 3536571.2988770003,
+      "cum_strat1": 3326666.408852499,
+      "cum_strat2": 5255920.351194199
+    },
+    {
+      "date_utc": "2024-12-26",
+      "benchmark_pnl": 51401.562973,
+      "strat1_pnl": 43396.993563,
+      "strat2_pnl": 59674.9302009,
+      "cum_benchmark": 3587972.8618500005,
+      "cum_strat1": 3370063.402415499,
+      "cum_strat2": 5315595.281395099
+    },
+    {
+      "date_utc": "2024-12-27",
+      "benchmark_pnl": 2849.312899,
+      "strat1_pnl": 2818.863887,
+      "strat2_pnl": 3880.18159804,
+      "cum_benchmark": 3590822.1747490005,
+      "cum_strat1": 3372882.266302499,
+      "cum_strat2": 5319475.462993139
+    },
+    {
+      "date_utc": "2024-12-28",
+      "benchmark_pnl": 1127.436985,
+      "strat1_pnl": 1110.464043,
+      "strat2_pnl": 1276.10797912,
+      "cum_benchmark": 3591949.6117340005,
+      "cum_strat1": 3373992.730345499,
+      "cum_strat2": 5320751.570972259
+    },
+    {
+      "date_utc": "2024-12-29",
+      "benchmark_pnl": 2932.899086,
+      "strat1_pnl": 2542.83704,
+      "strat2_pnl": 3415.4106690400004,
+      "cum_benchmark": 3594882.5108200004,
+      "cum_strat1": 3376535.567385499,
+      "cum_strat2": 5324166.981641299
+    },
+    {
+      "date_utc": "2024-12-30",
+      "benchmark_pnl": 8657.018081,
+      "strat1_pnl": 4248.220819,
+      "strat2_pnl": 10602.1340927,
+      "cum_benchmark": 3603539.5289010005,
+      "cum_strat1": 3380783.788204499,
+      "cum_strat2": 5334769.115733999
+    },
+    {
+      "date_utc": "2024-12-31",
+      "benchmark_pnl": -4276.254108,
+      "strat1_pnl": -6864.62435,
+      "strat2_pnl": -5737.446975680001,
+      "cum_benchmark": 3599263.2747930004,
+      "cum_strat1": 3373919.163854499,
+      "cum_strat2": 5329031.668758319
+    },
+    {
+      "date_utc": "2025-01-01",
+      "benchmark_pnl": 2272.76769,
+      "strat1_pnl": 1109.807905,
+      "strat2_pnl": 2494.3732983200002,
+      "cum_benchmark": 3601536.0424830006,
+      "cum_strat1": 3375028.971759499,
+      "cum_strat2": 5331526.042056639
+    },
+    {
+      "date_utc": "2025-01-02",
+      "benchmark_pnl": 8134.438155000001,
+      "strat1_pnl": 6056.828608,
+      "strat2_pnl": 9760.9437946,
+      "cum_benchmark": 3609670.4806380006,
+      "cum_strat1": 3381085.8003674992,
+      "cum_strat2": 5341286.9858512385
+    },
+    {
+      "date_utc": "2025-01-03",
+      "benchmark_pnl": 4671.049715,
+      "strat1_pnl": 2087.576383,
+      "strat2_pnl": 6047.21526716,
+      "cum_benchmark": 3614341.530353001,
+      "cum_strat1": 3383173.376750499,
+      "cum_strat2": 5347334.201118398
+    },
+    {
+      "date_utc": "2025-01-04",
+      "benchmark_pnl": 3978.5128640000003,
+      "strat1_pnl": 3408.513941,
+      "strat2_pnl": 5684.2922138799995,
+      "cum_benchmark": 3618320.043217001,
+      "cum_strat1": 3386581.890691499,
+      "cum_strat2": 5353018.493332279
+    },
+    {
+      "date_utc": "2025-01-05",
+      "benchmark_pnl": 1786.796002,
+      "strat1_pnl": 1244.865337,
+      "strat2_pnl": 2468.3034352,
+      "cum_benchmark": 3620106.839219001,
+      "cum_strat1": 3387826.7560284995,
+      "cum_strat2": 5355486.796767479
+    },
+    {
+      "date_utc": "2025-01-06",
+      "benchmark_pnl": 6046.471218000001,
+      "strat1_pnl": 2967.111557,
+      "strat2_pnl": 7947.589892,
+      "cum_benchmark": 3626153.3104370013,
+      "cum_strat1": 3390793.8675854993,
+      "cum_strat2": 5363434.386659479
+    },
+    {
+      "date_utc": "2025-01-07",
+      "benchmark_pnl": 20281.306818,
+      "strat1_pnl": 19348.208003,
+      "strat2_pnl": 10203.8281676,
+      "cum_benchmark": 3646434.6172550013,
+      "cum_strat1": 3410142.075588499,
+      "cum_strat2": 5373638.214827078
+    },
+    {
+      "date_utc": "2025-01-08",
+      "benchmark_pnl": 126027.19207199999,
+      "strat1_pnl": 3776.334889,
+      "strat2_pnl": 76195.785704,
+      "cum_benchmark": 3772461.809327001,
+      "cum_strat1": 3413918.410477499,
+      "cum_strat2": 5449834.000531078
+    },
+    {
+      "date_utc": "2025-01-09",
+      "benchmark_pnl": 4547.1812580000005,
+      "strat1_pnl": 49771.179135,
+      "strat2_pnl": -3020.7625454399995,
+      "cum_benchmark": 3777008.990585001,
+      "cum_strat1": 3463689.589612499,
+      "cum_strat2": 5446813.237985638
+    },
+    {
+      "date_utc": "2025-01-10",
+      "benchmark_pnl": 33440.231444,
+      "strat1_pnl": 22074.838273,
+      "strat2_pnl": 33440.231444,
+      "cum_benchmark": 3810449.222029001,
+      "cum_strat1": 3485764.427885499,
+      "cum_strat2": 5480253.469429638
+    },
+    {
+      "date_utc": "2025-01-11",
+      "benchmark_pnl": 1406.990609,
+      "strat1_pnl": 703.193167,
+      "strat2_pnl": 1318.8613278199998,
+      "cum_benchmark": 3811856.212638001,
+      "cum_strat1": 3486467.621052499,
+      "cum_strat2": 5481572.330757459
+    },
+    {
+      "date_utc": "2025-01-12",
+      "benchmark_pnl": 6065.1640800000005,
+      "strat1_pnl": 4926.002069,
+      "strat2_pnl": 7269.53633808,
+      "cum_benchmark": 3817921.376718001,
+      "cum_strat1": 3491393.623121499,
+      "cum_strat2": 5488841.867095538
+    },
+    {
+      "date_utc": "2025-01-13",
+      "benchmark_pnl": 20982.658074,
+      "strat1_pnl": 18106.660914,
+      "strat2_pnl": 24522.3816636,
+      "cum_benchmark": 3838904.034792001,
+      "cum_strat1": 3509500.284035499,
+      "cum_strat2": 5513364.248759138
+    },
+    {
+      "date_utc": "2025-01-14",
+      "benchmark_pnl": 5844.289521,
+      "strat1_pnl": 3361.900573,
+      "strat2_pnl": 7140.75420246,
+      "cum_benchmark": 3844748.324313001,
+      "cum_strat1": 3512862.184608499,
+      "cum_strat2": 5520505.002961598
+    },
+    {
+      "date_utc": "2025-01-15",
+      "benchmark_pnl": 14725.263549,
+      "strat1_pnl": 8258.4074,
+      "strat2_pnl": 20462.072651799997,
+      "cum_benchmark": 3859473.587862001,
+      "cum_strat1": 3521120.592008499,
+      "cum_strat2": 5540967.075613398
+    },
+    {
+      "date_utc": "2025-01-16",
+      "benchmark_pnl": 20129.51035,
+      "strat1_pnl": 914.96401,
+      "strat2_pnl": 29448.179113,
+      "cum_benchmark": 3879603.098212001,
+      "cum_strat1": 3522035.556018499,
+      "cum_strat2": 5570415.254726398
+    },
+    {
+      "date_utc": "2025-01-17",
+      "benchmark_pnl": 6060.980589,
+      "strat1_pnl": 5692.698663,
+      "strat2_pnl": 8931.6521595,
+      "cum_benchmark": 3885664.078801001,
+      "cum_strat1": 3527728.254681499,
+      "cum_strat2": 5579346.906885898
+    },
+    {
+      "date_utc": "2025-01-18",
+      "benchmark_pnl": 4408.493654999999,
+      "strat1_pnl": -370.94967800000046,
+      "strat2_pnl": 11508.5583075,
+      "cum_benchmark": 3890072.572456001,
+      "cum_strat1": 3527357.305003499,
+      "cum_strat2": 5590855.465193397
+    },
+    {
+      "date_utc": "2025-01-19",
+      "benchmark_pnl": 88800.634307,
+      "strat1_pnl": 13429.912878000001,
+      "strat2_pnl": 64945.79525234,
+      "cum_benchmark": 3978873.2067630007,
+      "cum_strat1": 3540787.2178814993,
+      "cum_strat2": 5655801.260445737
+    },
+    {
+      "date_utc": "2025-01-20",
+      "benchmark_pnl": 86324.992679,
+      "strat1_pnl": 39257.251338,
+      "strat2_pnl": 49246.07510408,
+      "cum_benchmark": 4065198.1994420006,
+      "cum_strat1": 3580044.4692194993,
+      "cum_strat2": 5705047.335549817
+    },
+    {
+      "date_utc": "2025-01-21",
+      "benchmark_pnl": 8803.699602,
+      "strat1_pnl": 6124.664585,
+      "strat2_pnl": 11205.75295648,
+      "cum_benchmark": 4074001.8990440005,
+      "cum_strat1": 3586169.133804499,
+      "cum_strat2": 5716253.088506297
+    },
+    {
+      "date_utc": "2025-01-22",
+      "benchmark_pnl": 20223.294429,
+      "strat1_pnl": 17301.188632,
+      "strat2_pnl": 28737.09213832,
+      "cum_benchmark": 4094225.1934730005,
+      "cum_strat1": 3603470.322436499,
+      "cum_strat2": 5744990.180644617
+    },
+    {
+      "date_utc": "2025-01-23",
+      "benchmark_pnl": 106157.684142,
+      "strat1_pnl": 96206.186837,
+      "strat2_pnl": 121325.061227,
+      "cum_benchmark": 4200382.877615,
+      "cum_strat1": 3699676.509273499,
+      "cum_strat2": 5866315.241871618
+    },
+    {
+      "date_utc": "2025-01-24",
+      "benchmark_pnl": 7415.037188,
+      "strat1_pnl": 6814.6875119999995,
+      "strat2_pnl": 8835.130007,
+      "cum_benchmark": 4207797.914803,
+      "cum_strat1": 3706491.196785499,
+      "cum_strat2": 5875150.371878617
+    },
+    {
+      "date_utc": "2025-01-25",
+      "benchmark_pnl": -13422.707768,
+      "strat1_pnl": -13564.295403999999,
+      "strat2_pnl": -1950.608764999999,
+      "cum_benchmark": 4194375.207035,
+      "cum_strat1": 3692926.9013814987,
+      "cum_strat2": 5873199.763113618
+    },
+    {
+      "date_utc": "2025-01-26",
+      "benchmark_pnl": 41494.608714,
+      "strat1_pnl": 41494.608714,
+      "strat2_pnl": 54458.054520879996,
+      "cum_benchmark": 4235869.815749001,
+      "cum_strat1": 3734421.5100954985,
+      "cum_strat2": 5927657.817634498
+    },
+    {
+      "date_utc": "2025-01-27",
+      "benchmark_pnl": 41503.695273,
+      "strat1_pnl": 40580.788369,
+      "strat2_pnl": 35958.04105134,
+      "cum_benchmark": 4277373.511022001,
+      "cum_strat1": 3775002.2984644985,
+      "cum_strat2": 5963615.858685838
+    },
+    {
+      "date_utc": "2025-01-28",
+      "benchmark_pnl": 16918.060022,
+      "strat1_pnl": 16731.42398,
+      "strat2_pnl": 22003.20564624,
+      "cum_benchmark": 4294291.571044001,
+      "cum_strat1": 3791733.7224444984,
+      "cum_strat2": 5985619.064332078
+    },
+    {
+      "date_utc": "2025-01-29",
+      "benchmark_pnl": 34780.861689,
+      "strat1_pnl": 32010.346169,
+      "strat2_pnl": 30268.94503008,
+      "cum_benchmark": 4329072.432733001,
+      "cum_strat1": 3823744.0686134985,
+      "cum_strat2": 6015888.009362158
+    },
+    {
+      "date_utc": "2025-01-30",
+      "benchmark_pnl": 18750.564854,
+      "strat1_pnl": 17469.570202,
+      "strat2_pnl": 24116.3356884,
+      "cum_benchmark": 4347822.997587001,
+      "cum_strat1": 3841213.6388154984,
+      "cum_strat2": 6040004.345050558
+    },
+    {
+      "date_utc": "2025-01-31",
+      "benchmark_pnl": 35992.120465,
+      "strat1_pnl": 35020.328807,
+      "strat2_pnl": 44659.96609456,
+      "cum_benchmark": 4383815.118052001,
+      "cum_strat1": 3876233.9676224985,
+      "cum_strat2": 6084664.311145118
+    },
+    {
+      "date_utc": "2025-02-01",
+      "benchmark_pnl": 56593.463836,
+      "strat1_pnl": 56992.674640000005,
+      "strat2_pnl": 40086.75872344,
+      "cum_benchmark": 4440408.581888001,
+      "cum_strat1": 3933226.6422624984,
+      "cum_strat2": 6124751.069868558
+    },
+    {
+      "date_utc": "2025-02-02",
+      "benchmark_pnl": 277184.586276,
+      "strat1_pnl": 100194.08706800001,
+      "strat2_pnl": 249357.634822,
+      "cum_benchmark": 4717593.168164002,
+      "cum_strat1": 4033420.7293304983,
+      "cum_strat2": 6374108.704690558
+    },
+    {
+      "date_utc": "2025-02-03",
+      "benchmark_pnl": 218563.123944,
+      "strat1_pnl": 114847.771529,
+      "strat2_pnl": 255838.90256664003,
+      "cum_benchmark": 4936156.292108002,
+      "cum_strat1": 4148268.500859498,
+      "cum_strat2": 6629947.607257198
+    },
+    {
+      "date_utc": "2025-02-04",
+      "benchmark_pnl": 453317.022813,
+      "strat1_pnl": 436783.816016,
+      "strat2_pnl": 259770.06842936002,
+      "cum_benchmark": 5389473.314921002,
+      "cum_strat1": 4585052.316875498,
+      "cum_strat2": 6889717.675686558
+    },
+    {
+      "date_utc": "2025-02-05",
+      "benchmark_pnl": 31099.975954999998,
+      "strat1_pnl": 15555.1627975,
+      "strat2_pnl": 29281.578093160002,
+      "cum_benchmark": 5420573.290876002,
+      "cum_strat1": 4600607.479672998,
+      "cum_strat2": 6918999.253779718
+    },
+    {
+      "date_utc": "2025-02-06",
+      "benchmark_pnl": 7635.792228,
+      "strat1_pnl": 4116.5739855,
+      "strat2_pnl": 8600.462348320001,
+      "cum_benchmark": 5428209.083104002,
+      "cum_strat1": 4604724.053658498,
+      "cum_strat2": 6927599.716128037
+    },
+    {
+      "date_utc": "2025-02-07",
+      "benchmark_pnl": 22695.833514,
+      "strat1_pnl": 15658.302829,
+      "strat2_pnl": 20673.02972256,
+      "cum_benchmark": 5450904.916618003,
+      "cum_strat1": 4620382.356487499,
+      "cum_strat2": 6948272.7458505975
+    },
+    {
+      "date_utc": "2025-02-08",
+      "benchmark_pnl": 2332.528687,
+      "strat1_pnl": 1608.283948,
+      "strat2_pnl": 2323.2079693600003,
+      "cum_benchmark": 5453237.445305003,
+      "cum_strat1": 4621990.640435498,
+      "cum_strat2": 6950595.953819958
+    },
+    {
+      "date_utc": "2025-02-09",
+      "benchmark_pnl": 205442.47296800002,
+      "strat1_pnl": 88023.1750385,
+      "strat2_pnl": 221545.38380288,
+      "cum_benchmark": 5658679.918273003,
+      "cum_strat1": 4710013.815473998,
+      "cum_strat2": 7172141.337622837
+    },
+    {
+      "date_utc": "2025-02-10",
+      "benchmark_pnl": 7093.074541,
+      "strat1_pnl": 4648.467896,
+      "strat2_pnl": 6340.893785939999,
+      "cum_benchmark": 5665772.992814003,
+      "cum_strat1": 4714662.2833699975,
+      "cum_strat2": 7178482.231408777
+    },
+    {
+      "date_utc": "2025-02-11",
+      "benchmark_pnl": 4505.511981,
+      "strat1_pnl": 3735.0745859999997,
+      "strat2_pnl": 5454.076049820001,
+      "cum_benchmark": 5670278.504795003,
+      "cum_strat1": 4718397.357955998,
+      "cum_strat2": 7183936.307458596
+    },
+    {
+      "date_utc": "2025-02-12",
+      "benchmark_pnl": 19737.689547,
+      "strat1_pnl": 13727.273507,
+      "strat2_pnl": 16351.59595876,
+      "cum_benchmark": 5690016.194342003,
+      "cum_strat1": 4732124.631462998,
+      "cum_strat2": 7200287.903417356
+    },
+    {
+      "date_utc": "2025-02-13",
+      "benchmark_pnl": 211258.329156,
+      "strat1_pnl": 107290.6633965,
+      "strat2_pnl": 211258.329156,
+      "cum_benchmark": 5901274.523498003,
+      "cum_strat1": 4839415.294859498,
+      "cum_strat2": 7411546.2325733565
+    },
+    {
+      "date_utc": "2025-02-14",
+      "benchmark_pnl": 27590.51584,
+      "strat1_pnl": 16764.64946,
+      "strat2_pnl": 26940.153837679998,
+      "cum_benchmark": 5928865.039338003,
+      "cum_strat1": 4856179.944319498,
+      "cum_strat2": 7438486.386411036
+    },
+    {
+      "date_utc": "2025-02-15",
+      "benchmark_pnl": 37440.056881,
+      "strat1_pnl": 18808.7714385,
+      "strat2_pnl": 37440.056881,
+      "cum_benchmark": 5966305.096219003,
+      "cum_strat1": 4874988.715757998,
+      "cum_strat2": 7475926.443292037
+    },
+    {
+      "date_utc": "2025-02-16",
+      "benchmark_pnl": 2418.931102,
+      "strat1_pnl": 1333.408845,
+      "strat2_pnl": 2473.92046968,
+      "cum_benchmark": 5968724.027321003,
+      "cum_strat1": 4876322.124602998,
+      "cum_strat2": 7478400.3637617165
+    },
+    {
+      "date_utc": "2025-02-17",
+      "benchmark_pnl": 3937.52993,
+      "strat1_pnl": 2784.9264465,
+      "strat2_pnl": 3975.68138624,
+      "cum_benchmark": 5972661.557251004,
+      "cum_strat1": 4879107.051049498,
+      "cum_strat2": 7482376.045147956
+    },
+    {
+      "date_utc": "2025-02-18",
+      "benchmark_pnl": 94400.153942,
+      "strat1_pnl": 48914.1063115,
+      "strat2_pnl": 98303.44125488,
+      "cum_benchmark": 6067061.711193004,
+      "cum_strat1": 4928021.157360998,
+      "cum_strat2": 7580679.486402837
+    },
+    {
+      "date_utc": "2025-02-19",
+      "benchmark_pnl": 50157.73474,
+      "strat1_pnl": 26488.2002875,
+      "strat2_pnl": 45267.00782512,
+      "cum_benchmark": 6117219.445933004,
+      "cum_strat1": 4954509.357648498,
+      "cum_strat2": 7625946.494227957
+    },
+    {
+      "date_utc": "2025-02-20",
+      "benchmark_pnl": 89659.355004,
+      "strat1_pnl": 45485.0420535,
+      "strat2_pnl": 87935.08033028,
+      "cum_benchmark": 6206878.800937003,
+      "cum_strat1": 4999994.399701999,
+      "cum_strat2": 7713881.574558237
+    },
+    {
+      "date_utc": "2025-02-21",
+      "benchmark_pnl": 43689.170281,
+      "strat1_pnl": 36671.459745,
+      "strat2_pnl": 43912.5537865,
+      "cum_benchmark": 6250567.971218004,
+      "cum_strat1": 5036665.859446999,
+      "cum_strat2": 7757794.128344737
+    },
+    {
+      "date_utc": "2025-02-22",
+      "benchmark_pnl": 17011.893458,
+      "strat1_pnl": 16476.046993,
+      "strat2_pnl": 16612.70687824,
+      "cum_benchmark": 6267579.864676004,
+      "cum_strat1": 5053141.906439999,
+      "cum_strat2": 7774406.835222977
+    },
+    {
+      "date_utc": "2025-02-23",
+      "benchmark_pnl": 21400.121724,
+      "strat1_pnl": 10674.1600135,
+      "strat2_pnl": 21400.121724,
+      "cum_benchmark": 6288979.9864000045,
+      "cum_strat1": 5063816.066453499,
+      "cum_strat2": 7795806.956946977
+    },
+    {
+      "date_utc": "2025-02-24",
+      "benchmark_pnl": 94372.920704,
+      "strat1_pnl": 85535.288409,
+      "strat2_pnl": 95773.877255,
+      "cum_benchmark": 6383352.907104004,
+      "cum_strat1": 5149351.354862499,
+      "cum_strat2": 7891580.834201978
+    },
+    {
+      "date_utc": "2025-02-25",
+      "benchmark_pnl": 165683.870315,
+      "strat1_pnl": 108013.2078655,
+      "strat2_pnl": 233255.5390215,
+      "cum_benchmark": 6549036.777419005,
+      "cum_strat1": 5257364.562727999,
+      "cum_strat2": 8124836.373223478
+    },
+    {
+      "date_utc": "2025-02-26",
+      "benchmark_pnl": -3088.4468940000006,
+      "strat1_pnl": -33270.9104935,
+      "strat2_pnl": 24152.13358892,
+      "cum_benchmark": 6545948.330525004,
+      "cum_strat1": 5224093.652234499,
+      "cum_strat2": 8148988.506812398
+    },
+    {
+      "date_utc": "2025-02-27",
+      "benchmark_pnl": 150306.62396599998,
+      "strat1_pnl": 147206.372847,
+      "strat2_pnl": 267549.550718,
+      "cum_benchmark": 6696254.954491004,
+      "cum_strat1": 5371300.0250814995,
+      "cum_strat2": 8416538.057530398
+    },
+    {
+      "date_utc": "2025-02-28",
+      "benchmark_pnl": 77819.274591,
+      "strat1_pnl": 34245.208517499996,
+      "strat2_pnl": 103506.62948912,
+      "cum_benchmark": 6774074.229082004,
+      "cum_strat1": 5405545.233599,
+      "cum_strat2": 8520044.687019518
+    },
+    {
+      "date_utc": "2025-03-01",
+      "benchmark_pnl": 10128.274607,
+      "strat1_pnl": 9812.9357425,
+      "strat2_pnl": 15965.605931600001,
+      "cum_benchmark": 6784202.503689004,
+      "cum_strat1": 5415358.1693415,
+      "cum_strat2": 8536010.292951118
+    },
+    {
+      "date_utc": "2025-03-02",
+      "benchmark_pnl": 70910.713087,
+      "strat1_pnl": 61507.9868615,
+      "strat2_pnl": 46769.34532396,
+      "cum_benchmark": 6855113.216776004,
+      "cum_strat1": 5476866.156203,
+      "cum_strat2": 8582779.638275078
+    },
+    {
+      "date_utc": "2025-03-03",
+      "benchmark_pnl": 632873.423559,
+      "strat1_pnl": 612855.9395035,
+      "strat2_pnl": 810638.2177498201,
+      "cum_benchmark": 7487986.640335004,
+      "cum_strat1": 6089722.0957065,
+      "cum_strat2": 9393417.856024899
+    },
+    {
+      "date_utc": "2025-03-04",
+      "benchmark_pnl": 232134.79451,
+      "strat1_pnl": 117902.816317,
+      "strat2_pnl": 290567.793113,
+      "cum_benchmark": 7720121.434845004,
+      "cum_strat1": 6207624.912023501,
+      "cum_strat2": 9683985.6491379
+    },
+    {
+      "date_utc": "2025-03-05",
+      "benchmark_pnl": 201588.09614900002,
+      "strat1_pnl": 103653.0327675,
+      "strat2_pnl": 81396.69766040001,
+      "cum_benchmark": 7921709.530994005,
+      "cum_strat1": 6311277.944791,
+      "cum_strat2": 9765382.346798299
+    },
+    {
+      "date_utc": "2025-03-06",
+      "benchmark_pnl": 22311.519091000002,
+      "strat1_pnl": 20475.462209,
+      "strat2_pnl": 15222.6512625,
+      "cum_benchmark": 7944021.050085004,
+      "cum_strat1": 6331753.407000001,
+      "cum_strat2": 9780604.998060798
+    },
+    {
+      "date_utc": "2025-03-07",
+      "benchmark_pnl": 157235.039383,
+      "strat1_pnl": 90398.739769,
+      "strat2_pnl": 141701.0174678,
+      "cum_benchmark": 8101256.089468004,
+      "cum_strat1": 6422152.146769,
+      "cum_strat2": 9922306.015528599
+    },
+    {
+      "date_utc": "2025-03-08",
+      "benchmark_pnl": 9609.358807,
+      "strat1_pnl": 4872.6527485,
+      "strat2_pnl": 7736.36571272,
+      "cum_benchmark": 8110865.4482750045,
+      "cum_strat1": 6427024.7995175,
+      "cum_strat2": 9930042.38124132
+    },
+    {
+      "date_utc": "2025-03-09",
+      "benchmark_pnl": 20817.095659,
+      "strat1_pnl": 18157.939429000002,
+      "strat2_pnl": 20463.72935334,
+      "cum_benchmark": 8131682.543934004,
+      "cum_strat1": 6445182.7389465,
+      "cum_strat2": 9950506.11059466
+    },
+    {
+      "date_utc": "2025-03-10",
+      "benchmark_pnl": -51970.275050000004,
+      "strat1_pnl": -24.753692500001048,
+      "strat2_pnl": -15264.1077272,
+      "cum_benchmark": 8079712.268884004,
+      "cum_strat1": 6445157.985254,
+      "cum_strat2": 9935242.00286746
+    },
+    {
+      "date_utc": "2025-03-11",
+      "benchmark_pnl": 223399.891606,
+      "strat1_pnl": 125510.5738235,
+      "strat2_pnl": 104420.24706224,
+      "cum_benchmark": 8303112.160490004,
+      "cum_strat1": 6570668.5590775,
+      "cum_strat2": 10039662.2499297
+    },
+    {
+      "date_utc": "2025-03-12",
+      "benchmark_pnl": 34014.498988,
+      "strat1_pnl": 12856.717098500001,
+      "strat2_pnl": 26150.724466400003,
+      "cum_benchmark": 8337126.659478004,
+      "cum_strat1": 6583525.276176,
+      "cum_strat2": 10065812.9743961
+    },
+    {
+      "date_utc": "2025-03-13",
+      "benchmark_pnl": 24370.858321,
+      "strat1_pnl": 13905.0358595,
+      "strat2_pnl": 26036.301976500003,
+      "cum_benchmark": 8361497.517799004,
+      "cum_strat1": 6597430.3120355,
+      "cum_strat2": 10091849.2763726
+    },
+    {
+      "date_utc": "2025-03-14",
+      "benchmark_pnl": 92714.197018,
+      "strat1_pnl": 72321.5171225,
+      "strat2_pnl": 87892.743588,
+      "cum_benchmark": 8454211.714817004,
+      "cum_strat1": 6669751.829158,
+      "cum_strat2": 10179742.0199606
+    },
+    {
+      "date_utc": "2025-03-15",
+      "benchmark_pnl": 33497.074281,
+      "strat1_pnl": -622.0886220000001,
+      "strat2_pnl": 35947.7399174,
+      "cum_benchmark": 8487708.789098004,
+      "cum_strat1": 6669129.740536,
+      "cum_strat2": 10215689.759878
+    },
+    {
+      "date_utc": "2025-03-16",
+      "benchmark_pnl": -2008.9029359999984,
+      "strat1_pnl": -6100.7508124999995,
+      "strat2_pnl": -2250.9019287999968,
+      "cum_benchmark": 8485699.886162004,
+      "cum_strat1": 6663028.9897235,
+      "cum_strat2": 10213438.857949201
+    },
+    {
+      "date_utc": "2025-03-17",
+      "benchmark_pnl": 93959.62230999999,
+      "strat1_pnl": 82884.8944475,
+      "strat2_pnl": 122577.51177184,
+      "cum_benchmark": 8579659.508472003,
+      "cum_strat1": 6745913.884171,
+      "cum_strat2": 10336016.36972104
+    },
+    {
+      "date_utc": "2025-03-18",
+      "benchmark_pnl": 7483.304346,
+      "strat1_pnl": 4943.513693,
+      "strat2_pnl": 6058.55105576,
+      "cum_benchmark": 8587142.812818004,
+      "cum_strat1": 6750857.397864,
+      "cum_strat2": 10342074.9207768
+    },
+    {
+      "date_utc": "2025-03-19",
+      "benchmark_pnl": 34708.54713,
+      "strat1_pnl": 22549.681598,
+      "strat2_pnl": 22627.74940368,
+      "cum_benchmark": 8621851.359948004,
+      "cum_strat1": 6773407.079462,
+      "cum_strat2": 10364702.670180479
+    },
+    {
+      "date_utc": "2025-03-20",
+      "benchmark_pnl": 2357.092573,
+      "strat1_pnl": 1109.151539,
+      "strat2_pnl": 2355.2521955,
+      "cum_benchmark": 8624208.452521004,
+      "cum_strat1": 6774516.231001,
+      "cum_strat2": 10367057.922375979
+    },
+    {
+      "date_utc": "2025-03-21",
+      "benchmark_pnl": 12516.252424,
+      "strat1_pnl": 6692.503627,
+      "strat2_pnl": 10498.52143884,
+      "cum_benchmark": 8636724.704945004,
+      "cum_strat1": 6781208.734628,
+      "cum_strat2": 10377556.44381482
+    },
+    {
+      "date_utc": "2025-03-22",
+      "benchmark_pnl": 8998.232514,
+      "strat1_pnl": 4528.1200745,
+      "strat2_pnl": 11347.758389760002,
+      "cum_benchmark": 8645722.937459003,
+      "cum_strat1": 6785736.854702501,
+      "cum_strat2": 10388904.20220458
+    },
+    {
+      "date_utc": "2025-03-23",
+      "benchmark_pnl": 13858.034381,
+      "strat1_pnl": 7717.6554955,
+      "strat2_pnl": 13155.5834294,
+      "cum_benchmark": 8659580.971840004,
+      "cum_strat1": 6793454.510198001,
+      "cum_strat2": 10402059.78563398
+    },
+    {
+      "date_utc": "2025-03-24",
+      "benchmark_pnl": 135808.700965,
+      "strat1_pnl": 50398.9958795,
+      "strat2_pnl": 131133.4223573,
+      "cum_benchmark": 8795389.672805004,
+      "cum_strat1": 6843853.506077501,
+      "cum_strat2": 10533193.20799128
+    },
+    {
+      "date_utc": "2025-03-25",
+      "benchmark_pnl": 5973.894923,
+      "strat1_pnl": 2251.2669645,
+      "strat2_pnl": 5946.71600404,
+      "cum_benchmark": 8801363.567728003,
+      "cum_strat1": 6846104.773042001,
+      "cum_strat2": 10539139.92399532
+    },
+    {
+      "date_utc": "2025-03-26",
+      "benchmark_pnl": 25443.537876,
+      "strat1_pnl": 14694.862599,
+      "strat2_pnl": 26649.05242752,
+      "cum_benchmark": 8826807.105604004,
+      "cum_strat1": 6860799.635641001,
+      "cum_strat2": 10565788.976422839
+    },
+    {
+      "date_utc": "2025-03-27",
+      "benchmark_pnl": 48702.545905,
+      "strat1_pnl": 26318.8369445,
+      "strat2_pnl": 48682.370568,
+      "cum_benchmark": 8875509.651509004,
+      "cum_strat1": 6887118.472585501,
+      "cum_strat2": 10614471.346990839
+    },
+    {
+      "date_utc": "2025-03-28",
+      "benchmark_pnl": 23517.537782,
+      "strat1_pnl": 12148.6519305,
+      "strat2_pnl": 25835.49448688,
+      "cum_benchmark": 8899027.189291004,
+      "cum_strat1": 6899267.124516001,
+      "cum_strat2": 10640306.841477718
+    },
+    {
+      "date_utc": "2025-03-29",
+      "benchmark_pnl": 8985.956622,
+      "strat1_pnl": 3970.8794869999997,
+      "strat2_pnl": 22053.722187119998,
+      "cum_benchmark": 8908013.145913005,
+      "cum_strat1": 6903238.004003001,
+      "cum_strat2": 10662360.563664839
+    },
+    {
+      "date_utc": "2025-03-30",
+      "benchmark_pnl": 15032.844293,
+      "strat1_pnl": 10540.0153625,
+      "strat2_pnl": 15784.78433072,
+      "cum_benchmark": 8923045.990206005,
+      "cum_strat1": 6913778.019365502,
+      "cum_strat2": 10678145.347995559
+    },
+    {
+      "date_utc": "2025-03-31",
+      "benchmark_pnl": 3804.9486159999997,
+      "strat1_pnl": 1173.893605,
+      "strat2_pnl": 4672.7035632,
+      "cum_benchmark": 8926850.938822005,
+      "cum_strat1": 6914951.912970502,
+      "cum_strat2": 10682818.051558759
+    },
+    {
+      "date_utc": "2025-04-01",
+      "benchmark_pnl": -1669.7787990000002,
+      "strat1_pnl": 1734.9012989999997,
+      "strat2_pnl": -6629.007510360001,
+      "cum_benchmark": 8925181.160023006,
+      "cum_strat1": 6916686.814269502,
+      "cum_strat2": 10676189.044048399
+    },
+    {
+      "date_utc": "2025-04-02",
+      "benchmark_pnl": 198719.634859,
+      "strat1_pnl": 102224.361066,
+      "strat2_pnl": 175657.39976224,
+      "cum_benchmark": 9123900.794882005,
+      "cum_strat1": 7018911.175335501,
+      "cum_strat2": 10851846.443810638
+    },
+    {
+      "date_utc": "2025-04-03",
+      "benchmark_pnl": 5272.497262,
+      "strat1_pnl": 4797.52315,
+      "strat2_pnl": 6951.745634999999,
+      "cum_benchmark": 9129173.292144004,
+      "cum_strat1": 7023708.698485501,
+      "cum_strat2": 10858798.189445637
+    },
+    {
+      "date_utc": "2025-04-04",
+      "benchmark_pnl": 2184.0884779999988,
+      "strat1_pnl": 14892.954182000001,
+      "strat2_pnl": 6106.394303680001,
+      "cum_benchmark": 9131357.380622005,
+      "cum_strat1": 7038601.652667501,
+      "cum_strat2": 10864904.583749317
+    },
+    {
+      "date_utc": "2025-04-05",
+      "benchmark_pnl": 4178.427732,
+      "strat1_pnl": 3305.045925,
+      "strat2_pnl": 2540.2404447999998,
+      "cum_benchmark": 9135535.808354005,
+      "cum_strat1": 7041906.698592501,
+      "cum_strat2": 10867444.824194117
+    },
+    {
+      "date_utc": "2025-04-06",
+      "benchmark_pnl": 37145.7286,
+      "strat1_pnl": 28233.312335,
+      "strat2_pnl": 81807.02548448001,
+      "cum_benchmark": 9172681.536954004,
+      "cum_strat1": 7070140.010927501,
+      "cum_strat2": 10949251.849678596
+    },
+    {
+      "date_utc": "2025-04-07",
+      "benchmark_pnl": 43344.875183000004,
+      "strat1_pnl": 32096.3147,
+      "strat2_pnl": 81025.9878299,
+      "cum_benchmark": 9216026.412137004,
+      "cum_strat1": 7102236.325627501,
+      "cum_strat2": 11030277.837508496
+    },
+    {
+      "date_utc": "2025-04-08",
+      "benchmark_pnl": 36416.74677,
+      "strat1_pnl": 28125.112145,
+      "strat2_pnl": 24446.56803104,
+      "cum_benchmark": 9252443.158907004,
+      "cum_strat1": 7130361.437772501,
+      "cum_strat2": 11054724.405539535
+    },
+    {
+      "date_utc": "2025-04-09",
+      "benchmark_pnl": 146424.966292,
+      "strat1_pnl": 10022.928780999999,
+      "strat2_pnl": -122809.39693744,
+      "cum_benchmark": 9398868.125199003,
+      "cum_strat1": 7140384.366553501,
+      "cum_strat2": 10931915.008602096
+    },
+    {
+      "date_utc": "2025-04-10",
+      "benchmark_pnl": 44337.764566,
+      "strat1_pnl": 39350.891789,
+      "strat2_pnl": 47423.11637576,
+      "cum_benchmark": 9443205.889765004,
+      "cum_strat1": 7179735.258342501,
+      "cum_strat2": 10979338.124977855
+    },
+    {
+      "date_utc": "2025-04-11",
+      "benchmark_pnl": 152858.153685,
+      "strat1_pnl": 149626.8555065,
+      "strat2_pnl": 83071.8697165,
+      "cum_benchmark": 9596064.043450003,
+      "cum_strat1": 7329362.113849001,
+      "cum_strat2": 11062409.994694356
+    },
+    {
+      "date_utc": "2025-04-12",
+      "benchmark_pnl": 402485.239189,
+      "strat1_pnl": 399927.7573435,
+      "strat2_pnl": 432485.70908769994,
+      "cum_benchmark": 9998549.282639004,
+      "cum_strat1": 7729289.871192501,
+      "cum_strat2": 11494895.703782056
+    },
+    {
+      "date_utc": "2025-04-13",
+      "benchmark_pnl": 47331.968911,
+      "strat1_pnl": 33607.207258,
+      "strat2_pnl": 46945.8146435,
+      "cum_benchmark": 10045881.251550004,
+      "cum_strat1": 7762897.078450501,
+      "cum_strat2": 11541841.518425556
+    },
+    {
+      "date_utc": "2025-04-14",
+      "benchmark_pnl": 41034.451349999996,
+      "strat1_pnl": 35659.5022525,
+      "strat2_pnl": 40017.740868,
+      "cum_benchmark": 10086915.702900004,
+      "cum_strat1": 7798556.580703001,
+      "cum_strat2": 11581859.259293556
+    },
+    {
+      "date_utc": "2025-04-15",
+      "benchmark_pnl": 65220.012642,
+      "strat1_pnl": 63719.636966,
+      "strat2_pnl": 56338.10496648,
+      "cum_benchmark": 10152135.715542004,
+      "cum_strat1": 7862276.217669001,
+      "cum_strat2": 11638197.364260036
+    },
+    {
+      "date_utc": "2025-04-16",
+      "benchmark_pnl": 64108.009494,
+      "strat1_pnl": 62314.0269925,
+      "strat2_pnl": 29788.19814888,
+      "cum_benchmark": 10216243.725036003,
+      "cum_strat1": 7924590.244661501,
+      "cum_strat2": 11667985.562408917
+    },
+    {
+      "date_utc": "2025-04-17",
+      "benchmark_pnl": 42765.363192,
+      "strat1_pnl": 40318.0373525,
+      "strat2_pnl": 29149.3073992,
+      "cum_benchmark": 10259009.088228002,
+      "cum_strat1": 7964908.282014,
+      "cum_strat2": 11697134.869808117
+    },
+    {
+      "date_utc": "2025-04-18",
+      "benchmark_pnl": -31985.635386,
+      "strat1_pnl": -34895.8764575,
+      "strat2_pnl": -49621.7711326,
+      "cum_benchmark": 10227023.452842003,
+      "cum_strat1": 7930012.4055565,
+      "cum_strat2": 11647513.098675517
+    },
+    {
+      "date_utc": "2025-04-19",
+      "benchmark_pnl": 70323.882362,
+      "strat1_pnl": 69681.098952,
+      "strat2_pnl": 50861.18652848,
+      "cum_benchmark": 10297347.335204003,
+      "cum_strat1": 7999693.5045085,
+      "cum_strat2": 11698374.285203997
+    },
+    {
+      "date_utc": "2025-04-20",
+      "benchmark_pnl": 48126.158055,
+      "strat1_pnl": 36990.356076000004,
+      "strat2_pnl": 55429.50063114,
+      "cum_benchmark": 10345473.493259003,
+      "cum_strat1": 8036683.8605845,
+      "cum_strat2": 11753803.785835138
+    },
+    {
+      "date_utc": "2025-04-21",
+      "benchmark_pnl": 31264.441364,
+      "strat1_pnl": 33472.794042999994,
+      "strat2_pnl": 12024.953019880002,
+      "cum_benchmark": 10376737.934623003,
+      "cum_strat1": 8070156.6546275,
+      "cum_strat2": 11765828.738855017
+    },
+    {
+      "date_utc": "2025-04-22",
+      "benchmark_pnl": -73983.572089,
+      "strat1_pnl": -55829.71144000001,
+      "strat2_pnl": -85182.60211474,
+      "cum_benchmark": 10302754.362534003,
+      "cum_strat1": 8014326.9431875,
+      "cum_strat2": 11680646.136740277
+    },
+    {
+      "date_utc": "2025-04-23",
+      "benchmark_pnl": -263645.034956,
+      "strat1_pnl": -305100.074319,
+      "strat2_pnl": -59117.16055768003,
+      "cum_benchmark": 10039109.327578003,
+      "cum_strat1": 7709226.8688685,
+      "cum_strat2": 11621528.976182597
+    },
+    {
+      "date_utc": "2025-04-24",
+      "benchmark_pnl": 16886.714344,
+      "strat1_pnl": 5282.012375,
+      "strat2_pnl": 14859.47618196,
+      "cum_benchmark": 10055996.041922003,
+      "cum_strat1": 7714508.8812435,
+      "cum_strat2": 11636388.452364556
+    },
+    {
+      "date_utc": "2025-04-25",
+      "benchmark_pnl": 11334.80486,
+      "strat1_pnl": 11269.921564,
+      "strat2_pnl": 12993.8981064,
+      "cum_benchmark": 10067330.846782003,
+      "cum_strat1": 7725778.8028075,
+      "cum_strat2": 11649382.350470956
+    },
+    {
+      "date_utc": "2025-04-26",
+      "benchmark_pnl": -4271.024566,
+      "strat1_pnl": -4824.30603,
+      "strat2_pnl": -5475.7966912,
+      "cum_benchmark": 10063059.822216002,
+      "cum_strat1": 7720954.4967775,
+      "cum_strat2": 11643906.553779757
+    },
+    {
+      "date_utc": "2025-04-27",
+      "benchmark_pnl": 2609.847432,
+      "strat1_pnl": 2396.597938,
+      "strat2_pnl": 3188.62383768,
+      "cum_benchmark": 10065669.669648003,
+      "cum_strat1": 7723351.0947155,
+      "cum_strat2": 11647095.177617436
+    },
+    {
+      "date_utc": "2025-04-28",
+      "benchmark_pnl": 53507.209606,
+      "strat1_pnl": 54632.098128,
+      "strat2_pnl": 58548.95967720001,
+      "cum_benchmark": 10119176.879254002,
+      "cum_strat1": 7777983.1928435005,
+      "cum_strat2": 11705644.137294637
+    },
+    {
+      "date_utc": "2025-04-29",
+      "benchmark_pnl": 121093.546771,
+      "strat1_pnl": 75657.896539,
+      "strat2_pnl": 140137.4357748,
+      "cum_benchmark": 10240270.426025001,
+      "cum_strat1": 7853641.0893825,
+      "cum_strat2": 11845781.573069436
+    },
+    {
+      "date_utc": "2025-04-30",
+      "benchmark_pnl": -7787.045364999997,
+      "strat1_pnl": 104635.616328,
+      "strat2_pnl": -5852.154506559998,
+      "cum_benchmark": 10232483.380660001,
+      "cum_strat1": 7958276.7057105005,
+      "cum_strat2": 11839929.418562876
+    },
+    {
+      "date_utc": "2025-05-01",
+      "benchmark_pnl": 64475.562776,
+      "strat1_pnl": 2676.476483,
+      "strat2_pnl": 68170.1284496,
+      "cum_benchmark": 10296958.943436,
+      "cum_strat1": 7960953.182193501,
+      "cum_strat2": 11908099.547012476
+    }
+  ]
+}

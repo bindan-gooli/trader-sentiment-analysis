@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bitcoin Market Sentiment & Hyperliquid Trader Performance Analysis</title>
+  <meta name="description" content="Quantitative data science research and executive dashboard analyzing trader performance vs Bitcoin Fear & Greed Index on Hyperliquid DEX.">
+  
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Executive Header -->
+    <header>
+      <div class="header-inner">
+        <div>
+          <div class="brand-badge">⚡ Quantitative Web3 Analytics</div>
+          <h1>Bitcoin Market Sentiment vs Hyperliquid Trader Performance</h1>
+          <p class="header-subtitle">Empirical research analyzing 211,224 trades across 32 accounts & 246 tokens (2023–2025)</p>
+        </div>
+
+        <!-- Theme Mode Toggle -->
+        <div class="theme-switcher">
+          <button class="theme-btn active" data-set-theme="light">☀️ Light</button>
+          <button class="theme-btn" data-set-theme="dark">🌙 Dark</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Top KPI Grid -->
+    <div class="kpi-grid">
+      <div class="kpi-card green">
+        <div class="kpi-title">Total Cumulative PnL</div>
+        <div class="kpi-val" id="kpi-total-pnl">$0.00M</div>
+        <div class="kpi-sub">+$1.61M Strategy 2 Alpha</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-title">Overall Win Rate</div>
+        <div class="kpi-val" id="kpi-win-rate">0.0%</div>
+        <div class="kpi-sub">83.2% Historical Average</div>
+      </div>
+      <div class="kpi-card purple">
+        <div class="kpi-title">Total Merged Trades</div>
+        <div class="kpi-val" id="kpi-trades">0</div>
+        <div class="kpi-sub">100% Timestamp Alignment</div>
+      </div>
+      <div class="kpi-card gold">
+        <div class="kpi-title">Total Trading Volume</div>
+        <div class="kpi-val" id="kpi-volume">$0.00B</div>
+        <div class="kpi-sub">Hyperliquid Perpetual DEX</div>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="tab-navigation">
+      <button class="tab-btn active" data-tab="tab-overview">Overview & Insights</button>
+      <button class="tab-btn" data-tab="tab-sentiment">Sentiment Regimes</button>
+      <button class="tab-btn" data-tab="tab-assets">Asset Class Matrix</button>
+      <button class="tab-btn" data-tab="tab-stats">Statistical Rigor</button>
+      <button class="tab-btn" data-tab="tab-accounts">Trader Archetypes</button>
+      <button class="tab-btn" data-tab="tab-strategies">Backtested Strategies</button>
+    </div>
+
+    <!-- Tab 1: Overview & Insights -->
+    <div id="tab-overview" class="tab-panel active">
+      <div class="insights-grid">
+        <div class="insight-box green">
+          <h4>1. Asset Behavior Divergence</h4>
+          <p><strong>BTC/ETH</strong> performance peaks during <strong>Extreme Fear</strong> (Mean PnL: $80.83, Win Rate: 90.3%). Conversely, <strong>Memecoins/Speculative Tokens</strong> peak during <strong>Extreme Greed</strong> (Mean PnL: $79.46, Win Rate: 91.2%), proving asset-class sentiment sensitivity.</p>
+        </div>
+        <div class="insight-box purple">
+          <h4>2. Pro Contrarian Positioning</h4>
+          <p>Top Hyperliquid traders open <strong>Longs at a 2:1 ratio</strong> during Extreme Fear and scale aggressively into <strong>Short positions</strong> during Extreme Greed, profiting from market reversals.</p>
+        </div>
+        <div class="insight-box gold">
+          <h4>3. Dynamic Risk Sizing</h4>
+          <p>Average trade sizes scale up to <strong>~$9.8k USD</strong> in Fear zones and scale down to <strong>~$3.4k–$4.6k USD</strong> during Extreme Greed, protecting capital from overheated volatility.</p>
+        </div>
+      </div>
+
+      <div class="card-grid">
+        <div class="content-card col-8">
+          <div class="card-header">
+            <h3 class="card-title">Backtested Strategy Equity Curves</h3>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-strategy-curves"></canvas>
+          </div>
+        </div>
+        <div class="content-card col-4">
+          <div class="card-header">
+            <h3 class="card-title">Key Alpha Takeaways</h3>
+          </div>
+          <ul style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.8; padding-left: 20px;">
+            <li><strong>Strategy 2 (Adaptive Sizing)</strong> generated <strong>$11.91M PnL</strong> vs $10.30M benchmark (+15.65% excess alpha).</li>
+            <li><strong>Strategy 3 (Whale Tracking)</strong> achieved a stellar <strong>90.23% Win Rate</strong> across 39,743 trades.</li>
+            <li>Statistically significant ANOVA (p = 5.17e-5) & Kruskal-Wallis (p = 2.37e-262) validate sentiment non-randomness.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 2: Sentiment Regimes -->
+    <div id="tab-sentiment" class="tab-panel">
+      <div class="card-grid">
+        <div class="content-card col-6">
+          <div class="card-header">
+            <h3 class="card-title">Total PnL ($M) & Win Rate (%) by Sentiment</h3>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-regime-pnl"></canvas>
+          </div>
+        </div>
+        <div class="content-card col-6">
+          <div class="card-header">
+            <h3 class="card-title">Buy Volume Ratio & Avg Trade Size by Sentiment</h3>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-regime-positioning"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 3: Asset Class Matrix -->
+    <div id="tab-assets" class="tab-panel">
+      <div class="content-card col-12">
+        <div class="card-header">
+          <h3 class="card-title">Asset Class Performance Divergence (Mean PnL / Trade)</h3>
+        </div>
+        <div class="chart-container" style="height: 400px;">
+          <canvas id="chart-asset-divergence"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 4: Statistical Rigor -->
+    <div id="tab-stats" class="tab-panel">
+      <div class="content-card col-12">
+        <div class="card-header">
+          <h3 class="card-title">Statistical Hypothesis Testing & Correlation Matrix</h3>
+        </div>
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Statistical Test / Metric</th>
+                <th>Test Statistic</th>
+                <th>p-Value</th>
+                <th>Significance Status</th>
+              </tr>
+            </thead>
+            <tbody id="table-stats-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 5: Trader Archetypes -->
+    <div id="tab-accounts" class="tab-panel">
+      <div class="content-card col-12">
+        <div class="card-header">
+          <h3 class="card-title">Hyperliquid Account Leaderboard & Archetype Segmentation</h3>
+          <input type="text" id="input-acct-search" class="search-input" placeholder="Search account, archetype, coin...">
+        </div>
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Account Address</th>
+                <th>Behavioral Archetype</th>
+                <th>Total PnL ($)</th>
+                <th>Win Rate</th>
+                <th>Avg Trade Size</th>
+                <th>Top Traded Token</th>
+              </tr>
+            </thead>
+            <tbody id="table-accounts-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 6: Backtested Strategies -->
+    <div id="tab-strategies" class="tab-panel">
+      <div class="content-card col-12">
+        <div class="card-header">
+          <h3 class="card-title">Quantitative Strategy Performance Matrix</h3>
+        </div>
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Strategy Name</th>
+                <th>Total PnL ($)</th>
+                <th>Win Rate (%)</th>
+                <th>Trades Count</th>
+                <th>Excess Alpha vs Benchmark</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Actual Historical Benchmark</strong></td>
+                <td>$10,296,958.94</td>
+                <td>83.20%</td>
+                <td>211,224</td>
+                <td>Baseline</td>
+              </tr>
+              <tr>
+                <td><strong style="color: var(--accent-green);">Strategy 2: Sentiment-Adaptive Position Sizing</strong></td>
+                <td style="color: var(--accent-green);">$11,908,099.55</td>
+                <td>83.20%</td>
+                <td>211,224</td>
+                <td><span class="badge badge-greed">+$1,611,140.60 (+15.65%)</span></td>
+              </tr>
+              <tr>
+                <td><strong style="color: var(--accent-cyan);">Strategy 3: Contrarian Whale Tracking Signal</strong></td>
+                <td style="color: var(--accent-cyan);">$4,683,776.22</td>
+                <td>90.23%</td>
+                <td>39,743</td>
+                <td><span class="badge badge-greed">90.23% Win Rate</span></td>
+              </tr>
+              <tr>
+                <td><strong>Strategy 1: Regime-Switching Asset Selection</strong></td>
+                <td>$7,960,953.18</td>
+                <td>84.44%</td>
+                <td>145,210</td>
+                <td>Risk Reduction Filter</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

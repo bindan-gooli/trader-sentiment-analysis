@@ -1,0 +1,289 @@
+{
+  "anova_pnl": {
+    "f_statistic": 6.235582027494192,
+    "p_value": 5.170346909300262e-05,
+    "significant": true
+  },
+  "kruskal_pnl": {
+    "h_statistic": 1217.6518979603243,
+    "p_value": 2.3738639143571814e-262,
+    "significant": true
+  },
+  "chi2_win_rate": {
+    "chi2_stat": 2020.3668251418035,
+    "p_value": 0.0,
+    "significant": true
+  },
+  "chi2_side": {
+    "chi2_stat": 573.6448285759409,
+    "p_value": 7.829477859674094e-123,
+    "significant": true
+  },
+  "correlations": {
+    "total_pnl": {
+      "pearson_r": -0.09262359100816339,
+      "pearson_p": 0.04340011325851573,
+      "spearman_rho": 0.01501357947797892,
+      "spearman_p": 0.7438835871626839
+    },
+    "mean_pnl": {
+      "pearson_r": 0.026365017962514548,
+      "pearson_p": 0.5661003351485299,
+      "spearman_rho": 0.07073321053411596,
+      "spearman_p": 0.12329494630174069
+    },
+    "win_rate": {
+      "pearson_r": 0.08127619854481823,
+      "pearson_p": 0.07647646425559253,
+      "spearman_rho": 0.12013259705645297,
+      "spearman_p": 0.008700581317667423
+    },
+    "total_volume": {
+      "pearson_r": -0.2735692828605427,
+      "pearson_p": 1.2867719913238267e-09,
+      "spearman_rho": -0.0707254618618449,
+      "spearman_p": 0.123336137334791
+    },
+    "avg_size": {
+      "pearson_r": -0.04711653040980338,
+      "pearson_p": 0.3049724855501805,
+      "spearman_rho": -0.10397821861037516,
+      "spearman_p": 0.023285054553834963
+    },
+    "long_short_ratio": {
+      "pearson_r": -0.032150418221180595,
+      "pearson_p": 0.4840672141377764,
+      "spearman_rho": 0.011382329689059572,
+      "spearman_p": 0.8043756509010753
+    }
+  },
+  "coin_category_breakdown": [
+    {
+      "coin_cat": "Major (BTC/ETH)",
+      "classification": "Extreme Fear",
+      "trades": 3470,
+      "total_pnl": 280471.636108,
+      "mean_pnl": 80.82756083804034,
+      "median_pnl": 0.0,
+      "win_rate": 0.9030233884768968,
+      "total_vol": 50276195.06,
+      "avg_size": 14488.817020172912
+    },
+    {
+      "coin_cat": "Major (BTC/ETH)",
+      "classification": "Extreme Greed",
+      "trades": 4562,
+      "total_pnl": 52446.990273,
+      "mean_pnl": 11.496490634151689,
+      "median_pnl": 0.0,
+      "win_rate": 0.779976717112922,
+      "total_vol": 61354904.55,
+      "avg_size": 13449.124188952213
+    },
+    {
+      "coin_cat": "Major (BTC/ETH)",
+      "classification": "Fear",
+      "trades": 12533,
+      "total_pnl": 997332.416347,
+      "mean_pnl": 79.5765113178808,
+      "median_pnl": 0.0,
+      "win_rate": 0.86990538573508,
+      "total_vol": 343019246.96,
+      "avg_size": 27369.2848448097
+    },
+    {
+      "coin_cat": "Major (BTC/ETH)",
+      "classification": "Greed",
+      "trades": 10399,
+      "total_pnl": 495257.520134,
+      "mean_pnl": 47.6254947719973,
+      "median_pnl": 0.0,
+      "win_rate": 0.6962930847604596,
+      "total_vol": 190216447.5,
+      "avg_size": 18291.801855947688
+    },
+    {
+      "coin_cat": "Major (BTC/ETH)",
+      "classification": "Neutral",
+      "trades": 6258,
+      "total_pnl": 362515.008628,
+      "mean_pnl": 57.92825321636305,
+      "median_pnl": 0.0,
+      "win_rate": 0.8445615355664283,
+      "total_vol": 117646316.63,
+      "avg_size": 18799.347496005113
+    },
+    {
+      "coin_cat": "Meme / Special Perps",
+      "classification": "Extreme Fear",
+      "trades": 14931,
+      "total_pnl": 601954.008275,
+      "mean_pnl": 40.31571952816289,
+      "median_pnl": 0.0,
+      "win_rate": 0.7950155763239876,
+      "total_vol": 35698361.14,
+      "avg_size": 2390.8888312906033
+    },
+    {
+      "coin_cat": "Meme / Special Perps",
+      "classification": "Extreme Greed",
+      "trades": 30824,
+      "total_pnl": 2449200.56699,
+      "mean_pnl": 79.45758392778355,
+      "median_pnl": 0.0293245,
+      "win_rate": 0.9118444313494402,
+      "total_vol": 52075788.54,
+      "avg_size": 1689.455896055022
+    },
+    {
+      "coin_cat": "Meme / Special Perps",
+      "classification": "Fear",
+      "trades": 43670,
+      "total_pnl": 1125949.48572,
+      "mean_pnl": 25.783134548202426,
+      "median_pnl": 0.0,
+      "win_rate": 0.8577994300946779,
+      "total_vol": 86366913.33,
+      "avg_size": 1977.7172734142432
+    },
+    {
+      "coin_cat": "Meme / Special Perps",
+      "classification": "Greed",
+      "trades": 34188,
+      "total_pnl": 1241342.040025,
+      "mean_pnl": 36.30929098002223,
+      "median_pnl": 0.0,
+      "win_rate": 0.8001330229464583,
+      "total_vol": 54006948.13,
+      "avg_size": 1579.7048125073127
+    },
+    {
+      "coin_cat": "Meme / Special Perps",
+      "classification": "Neutral",
+      "trades": 31492,
+      "total_pnl": 637084.270968,
+      "mean_pnl": 20.230035277784836,
+      "median_pnl": 0.0,
+      "win_rate": 0.7905967956342266,
+      "total_vol": 53690085.66,
+      "avg_size": 1704.8801492442524
+    },
+    {
+      "coin_cat": "Top Altcoins",
+      "classification": "Extreme Fear",
+      "trades": 2902,
+      "total_pnl": 189908.332849,
+      "mean_pnl": 65.4405006371468,
+      "median_pnl": 0.0,
+      "win_rate": 0.5980891719745223,
+      "total_vol": 30451826.38,
+      "avg_size": 10493.392963473467
+    },
+    {
+      "coin_cat": "Top Altcoins",
+      "classification": "Extreme Greed",
+      "trades": 4794,
+      "total_pnl": 113473.533405,
+      "mean_pnl": 23.66990684292866,
+      "median_pnl": 0.0,
+      "win_rate": 0.8010680907877169,
+      "total_vol": 13734150.28,
+      "avg_size": 2864.8623863162284
+    },
+    {
+      "coin_cat": "Top Altcoins",
+      "classification": "Fear",
+      "trades": 5307,
+      "total_pnl": 744734.200257,
+      "mean_pnl": 140.3305446122103,
+      "median_pnl": 0.0,
+      "win_rate": 0.9404024767801857,
+      "total_vol": 56962396.49,
+      "avg_size": 10733.445730167703
+    },
+    {
+      "coin_cat": "Top Altcoins",
+      "classification": "Greed",
+      "trades": 4081,
+      "total_pnl": 702863.431357,
+      "mean_pnl": 172.22823605905415,
+      "median_pnl": 0.0,
+      "win_rate": 0.8646135967460779,
+      "total_vol": 25282543.53,
+      "avg_size": 6195.183418279834
+    },
+    {
+      "coin_cat": "Top Altcoins",
+      "classification": "Neutral",
+      "trades": 1813,
+      "total_pnl": 302425.5021,
+      "mean_pnl": 166.8094330391616,
+      "median_pnl": 0.0,
+      "win_rate": 0.8303850156087409,
+      "total_vol": 20405318.28,
+      "avg_size": 11255.001809156096
+    }
+  ],
+  "sentiment_regime_summary": [
+    {
+      "classification": "Extreme Fear",
+      "trades": 21303,
+      "total_pnl": 1072333.977232,
+      "mean_pnl": 50.33722842942309,
+      "median_pnl": 0.0,
+      "std_pnl": 1149.2774917922586,
+      "win_rate": 0.7844554106450475,
+      "total_volume": 116426382.58,
+      "avg_trade_size": 5465.257596582641,
+      "buy_ratio": 0.4663192977514904
+    },
+    {
+      "classification": "Fear",
+      "trades": 61510,
+      "total_pnl": 2868016.102324,
+      "mean_pnl": 46.62682657005365,
+      "median_pnl": 0.0,
+      "std_pnl": 903.1585588706413,
+      "win_rate": 0.8671827870500703,
+      "total_volume": 486348556.78,
+      "avg_trade_size": 7906.820952365469,
+      "buy_ratio": 0.4766704600877906
+    },
+    {
+      "classification": "Neutral",
+      "trades": 39563,
+      "total_pnl": 1302024.781696,
+      "mean_pnl": 32.91016307398326,
+      "median_pnl": 0.0,
+      "std_pnl": 558.5672619119846,
+      "win_rate": 0.8007369772765339,
+      "total_volume": 191741720.57,
+      "avg_trade_size": 4846.490927634406,
+      "buy_ratio": 0.5341354295680307
+    },
+    {
+      "classification": "Greed",
+      "trades": 48668,
+      "total_pnl": 2439462.991516,
+      "mean_pnl": 50.12457860433961,
+      "median_pnl": 0.0,
+      "std_pnl": 1166.6666642387524,
+      "win_rate": 0.7850344601247128,
+      "total_volume": 269505939.16,
+      "avg_trade_size": 5537.641554203995,
+      "buy_ratio": 0.49276732144324814
+    },
+    {
+      "classification": "Extreme Greed",
+      "trades": 40180,
+      "total_pnl": 2615121.090668,
+      "mean_pnl": 65.08514411816824,
+      "median_pnl": 0.0,
+      "std_pnl": 732.1905891467455,
+      "win_rate": 0.8891330308096489,
+      "total_volume": 127164843.37,
+      "avg_trade_size": 3164.8791281732206,
+      "buy_ratio": 0.4561473369835739
+    }
+  ]
+}
